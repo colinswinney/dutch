@@ -93,5 +93,49 @@
         { "q": "Why should you cancel in time?", "options": ["You pay a fine", "People are on the waiting list", "The instructor has to know"], "answer": 1 }
       ]
     }
+  ],
+  "dialogs": [
+    {
+      "id": "eerste-les",
+      "title": "Je eerste spinningles",
+      "titleEn": "Your first spin class",
+      "level": "A1 → A2",
+      "setting": "You arrive early for your first spin class. The instructor helps you set up the bike and explains what happens in the class. At the end, he asks how it went. People at the gym say je, not u.",
+      "roles": [{"id": "rick", "name": "Instructeur Rick", "en": "instructor", "voice": "male"}, {"id": "jij", "name": "Jij", "en": "you"}],
+      "lines": [
+        {"who": "rick", "nl": "Hoi! Ben je nieuw hier?", "en": "Hi! Are you new here?"},
+        {"who": "jij", "nl": "Ja, dit is mijn eerste les.", "en": "Yes, this is my first class."},
+        {"who": "rick", "nl": "Welkom! Ik ben Rick. Hoe heet jij?", "en": "Welcome! I'm Rick. What's your name?"},
+        {"who": "jij", "nl": "Ik heet Anna.", "en": "My name is Anna."},
+        {"who": "rick", "nl": "Leuk, Anna. Heb je al eens op een spinningfiets gezeten?", "en": "Nice to meet you, Anna. Have you ever been on a spin bike?"},
+        {"who": "jij", "nl": "Nee, nog nooit. Kun je me helpen met de fiets?", "en": "No, never. Can you help me with the bike?"},
+        {"who": "rick", "nl": "Natuurlijk. Ga eerst even naast de fiets staan.", "en": "Of course. First, stand next to the bike."},
+        {"who": "jij", "nl": "Zo?", "en": "Like this?"},
+        {"who": "rick", "nl": "Ja. Het zadel moet ongeveer op de hoogte van je heup zitten.", "en": "Yes. The saddle should be at about the height of your hip."},
+        {"who": "jij", "nl": "Hoe stel ik het zadel in?", "en": "How do I adjust the saddle?"},
+        {"who": "rick", "nl": "Trek aan deze knop en schuif het zadel omhoog.", "en": "Pull this knob and slide the saddle up."},
+        {"who": "jij", "nl": "Het zadel moet iets hoger, denk ik.", "en": "I think the saddle needs to be a bit higher."},
+        {"who": "rick", "nl": "Ja, nog een stukje. Zo is het goed. Ga maar zitten.", "en": "Yes, a little more. That's good. Go ahead and sit down."},
+        {"who": "jij", "nl": "En het stuur?", "en": "And the handlebars?"},
+        {"who": "rick", "nl": "Het stuur zit goed. Heb je een bidon en een handdoek?", "en": "The handlebars are fine. Do you have a water bottle and a towel?"},
+        {"who": "jij", "nl": "Ja, allebei.", "en": "Yes, both."},
+        {"who": "rick", "nl": "Mooi. Deze knop is de weerstand. Naar rechts is zwaarder, naar links is lichter.", "en": "Great. This knob is the resistance. To the right is harder, to the left is easier."},
+        {"who": "jij", "nl": "En als het te zwaar is?", "en": "And if it's too hard?"},
+        {"who": "rick", "nl": "Dan draai je hem gewoon terug. Doe vandaag maar rustig aan.", "en": "Then you just turn it back. Take it easy today."},
+        {"who": "jij", "nl": "Hoe lang duurt de les?", "en": "How long is the class?"},
+        {"who": "rick", "nl": "Vijfenveertig minuten. We beginnen met vijf minuten rustig fietsen.", "en": "Forty-five minutes. We start with five minutes of easy cycling."},
+        {"who": "jij", "nl": "Oké. Ik ben een beetje zenuwachtig.", "en": "OK. I'm a bit nervous."},
+        {"who": "rick", "nl": "Dat is normaal. Je hoeft niet alles mee te doen. Luister naar je lichaam.", "en": "That's normal. You don't have to do everything. Listen to your body."},
+        {"who": "jij", "nl": "Wat betekent ‘uit het zadel’?", "en": "What does \"uit het zadel\" mean?"},
+        {"who": "rick", "nl": "Dan ga je op de pedalen staan. Ik doe het eerst voor.", "en": "Then you stand up on the pedals. I'll show you first."},
+        {"who": "jij", "nl": "Goed. Dank je wel!", "en": "OK. Thank you!"},
+        {"who": "rick", "nl": "Graag gedaan. Veel plezier!", "en": "You're welcome. Have fun!"},
+        {"who": "rick", "nl": "En? Hoe was het?", "en": "So? How was it?"},
+        {"who": "jij", "nl": "Zwaar, maar heel leuk! Mijn benen zijn moe.", "en": "Hard, but really fun! My legs are tired."},
+        {"who": "rick", "nl": "Goed gedaan! Kom je volgende week weer?", "en": "Well done! Are you coming again next week?"},
+        {"who": "jij", "nl": "Ja, ik boek de les van dinsdag.", "en": "Yes, I'll book the Tuesday class."},
+        {"who": "rick", "nl": "Super. Tot dinsdag!", "en": "Great. See you Tuesday!"}
+      ]
+    }
   ]
 }

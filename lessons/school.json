@@ -114,5 +114,44 @@
         { "q": "Who wrote the message?", "options": ["The teacher", "Daan", "Daan's mother", "The school office"], "answer": 2 }
       ]
     }
+  ],
+  "dialogs": [
+    {
+      "id": "tienminutengesprek",
+      "title": "Het tienminutengesprek",
+      "titleEn": "The parent-teacher meeting",
+      "setting": "Your daughter Noor's teacher has ten minutes for each family. You hear how she is doing, ask how to help at home, and offer to help on the school trip.",
+      "roles": [{"id": "meester", "name": "Meester Joost", "en": "teacher", "voice": "male"}, {"id": "jij", "name": "Jij", "en": "you"}],
+      "lines": [
+        {"who": "meester", "nl": "Goedemiddag! Komt u binnen. U bent de moeder van Noor, toch?", "en": "Good afternoon! Come in. You're Noor's mother, right?"},
+        {"who": "jij", "nl": "Ja, dat klopt. Goedemiddag.", "en": "Yes, that's right. Good afternoon."},
+        {"who": "meester", "nl": "Gaat u zitten. Fijn dat u er bent.", "en": "Have a seat. Good of you to come."},
+        {"who": "jij", "nl": "Dank u. Hoe gaat het met Noor in de klas?", "en": "Thank you. How is Noor doing in class?"},
+        {"who": "meester", "nl": "Goed! Ze is vrolijk en ze werkt hard.", "en": "Well! She's cheerful and she works hard."},
+        {"who": "jij", "nl": "Wat fijn om te horen.", "en": "How nice to hear."},
+        {"who": "meester", "nl": "Ze heeft ook veel vriendinnen. Ze speelt vaak met Lotte en Sara.", "en": "She has lots of friends, too. She often plays with Lotte and Sara."},
+        {"who": "jij", "nl": "Ja, daar praat ze thuis ook veel over.", "en": "Yes, she talks about them a lot at home too."},
+        {"who": "meester", "nl": "Rekenen gaat heel goed. Lezen vindt ze nog een beetje moeilijk.", "en": "Math is going very well. She still finds reading a bit hard."},
+        {"who": "jij", "nl": "Hoe kunnen we haar thuis helpen?", "en": "How can we help her at home?"},
+        {"who": "meester", "nl": "Lees elke dag tien minuten samen. Dat mag ook in het Engels.", "en": "Read together for ten minutes every day. It can be in English too."},
+        {"who": "jij", "nl": "Echt? Ook in het Engels?", "en": "Really? In English too?"},
+        {"who": "meester", "nl": "Ja hoor. Lezen is lezen. Maar Nederlandse boeken uit de bibliotheek zijn ook handig.", "en": "Yes, really. Reading is reading. But Dutch books from the library are useful too."},
+        {"who": "jij", "nl": "Goed idee. We gaan zaterdag naar de bibliotheek.", "en": "Good idea. We'll go to the library on Saturday."},
+        {"who": "meester", "nl": "Spreekt Noor thuis Nederlands?", "en": "Does Noor speak Dutch at home?"},
+        {"who": "jij", "nl": "Een beetje. Wij leren het ook nog. Soms helpt zij ons!", "en": "A little. We're still learning it too. Sometimes she helps us!"},
+        {"who": "meester", "nl": "Dat is mooi. Kinderen leren een taal heel snel.", "en": "That's lovely. Children learn a language very fast."},
+        {"who": "jij", "nl": "Ja, veel sneller dan wij.", "en": "Yes, much faster than we do."},
+        {"who": "meester", "nl": "Heeft u nog vragen?", "en": "Do you have any other questions?"},
+        {"who": "jij", "nl": "Ja. Wanneer is de schoolreis?", "en": "Yes. When is the school trip?"},
+        {"who": "meester", "nl": "In juni. U krijgt daar binnenkort een brief over.", "en": "In June. You'll get a letter about it soon."},
+        {"who": "jij", "nl": "Zoekt u nog hulpouders?", "en": "Are you still looking for parent helpers?"},
+        {"who": "meester", "nl": "Ja, graag! Voor de schoolreis zoeken we nog twee ouders.", "en": "Yes, please! We still need two parents for the school trip."},
+        {"who": "jij", "nl": "Dan wil ik graag helpen.", "en": "Then I'd like to help."},
+        {"who": "meester", "nl": "Wat fijn. Ik zet uw naam op de lijst.", "en": "Wonderful. I'll put your name on the list."},
+        {"who": "jij", "nl": "Dank u wel voor het gesprek.", "en": "Thank you for the talk."},
+        {"who": "meester", "nl": "Graag gedaan. Tot ziens!", "en": "You're welcome. Goodbye!"},
+        {"who": "jij", "nl": "Tot ziens!", "en": "Goodbye!"}
+      ]
+    }
   ]
 }

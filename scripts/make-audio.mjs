@@ -4,7 +4,8 @@
 import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir, readdir, unlink, access } from 'node:fs/promises';
 import { homedir } from 'node:os';
-import { collectSpeechTexts } from './speech-texts.mjs';
+import { collectSpeech } from './speech-texts.mjs';
+import { EXTRA_VOICES } from '../js/util.js';
 
 const VOICE = { languageCode: 'nl-NL', name: 'nl-NL-Chirp3-HD-Achernar' };
 const dir = new URL('../audio/', import.meta.url);
@@ -17,16 +18,30 @@ if (!key) {
 }
 
 await mkdir(dir, { recursive: true });
-const fileFor = (text) => `${createHash('sha1').update(`${VOICE.name}|${text}`).digest('hex').slice(0, 16)}.mp3`;
+const fileFor = (text, voice) => `${createHash('sha1').update(`${voice}|${text}`).digest('hex').slice(0, 16)}.mp3`;
 const exists = (name) => access(new URL(name, dir)).then(() => true, () => false);
 
-const texts = await collectSpeechTexts();
-const files = {};
+const speech = await collectSpeech();
+const unknown = Object.keys(speech.extra).filter((v) => !EXTRA_VOICES[v]);
+if (unknown.length) {
+  console.error(`Unknown dialog voice(s): ${unknown.join(', ')}. Add them to EXTRA_VOICES in js/util.js.`);
+  process.exit(1);
+}
+// One file map per voice. The main voice keeps the top-level "files" so older pages still find it.
+const voices = [
+  { id: null, name: VOICE.name, texts: speech.main },
+  ...Object.entries(speech.extra).map(([id, texts]) => ({ id, name: EXTRA_VOICES[id], texts })),
+];
 const todo = [];
-for (const text of texts) {
-  const name = fileFor(text);
-  files[text] = name;
-  if (!(await exists(name))) todo.push({ text, name });
+let total = 0;
+for (const voice of voices) {
+  voice.files = {};
+  for (const text of voice.texts) {
+    const name = fileFor(text, voice.name);
+    voice.files[text] = name;
+    total++;
+    if (!(await exists(name))) todo.push({ text, name, voice: voice.name });
+  }
 }
 
 let sent = 0;
@@ -35,12 +50,12 @@ const failed = [];
 const PACE_MS = 450;
 const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
-async function record({ text, name }) {
+async function record({ text, name, voice }) {
   for (let attempt = 1; attempt <= 6; attempt++) {
     const res = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
       method: 'POST',
       headers: { 'X-Goog-Api-Key': key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ input: { text }, voice: VOICE, audioConfig: { audioEncoding: 'MP3' } }),
+      body: JSON.stringify({ input: { text }, voice: { languageCode: VOICE.languageCode, name: voice }, audioConfig: { audioEncoding: 'MP3' } }),
     });
     const body = await res.json().catch(() => ({}));
     if (res.ok) {
@@ -66,14 +81,18 @@ for (const [i, job] of todo.entries()) {
 }
 
 // Only list lines whose file exists, so the app never asks for audio that failed.
-for (const [text, name] of Object.entries(files)) if (!(await exists(name))) delete files[text];
-
-const sorted = Object.fromEntries(Object.entries(files).sort(([a], [b]) => a.localeCompare(b, 'nl')));
-await writeFile(new URL('manifest.json', dir), `${JSON.stringify({ voice: VOICE.name, files: sorted })}\n`);
+for (const voice of voices) {
+  for (const [text, name] of Object.entries(voice.files)) if (!(await exists(name))) delete voice.files[text];
+  voice.files = Object.fromEntries(Object.entries(voice.files).sort(([a], [b]) => a.localeCompare(b, 'nl')));
+}
+const [main, ...extra] = voices;
+const manifest = { voice: main.name, files: main.files };
+if (extra.length) manifest.voices = Object.fromEntries(extra.map((v) => [v.id, { voice: v.name, files: v.files }]));
+await writeFile(new URL('manifest.json', dir), `${JSON.stringify(manifest)}\n`);
 
 let removed = 0;
 if (prune) {
-  const keep = new Set(Object.values(files));
+  const keep = new Set(voices.flatMap((v) => Object.values(v.files)));
   for (const name of await readdir(dir)) {
     if (name.endsWith('.mp3') && !keep.has(name)) {
       await unlink(new URL(name, dir));
@@ -83,4 +102,4 @@ if (prune) {
 }
 
 if (failed.length) console.error(`${failed.length} lines failed; run the script again to retry them:\n  ${failed.slice(0, 10).join('\n  ')}`);
-console.log(`${texts.length} lines · ${todo.length - failed.length} recorded now (${sent} characters sent) · ${texts.length - todo.length} already there${prune ? ` · ${removed} old files removed` : ''}`);
+console.log(`${total} lines · ${todo.length - failed.length} recorded now (${sent} characters sent) · ${total - todo.length} already there${prune ? ` · ${removed} old files removed` : ''}`);

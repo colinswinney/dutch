@@ -44,5 +44,49 @@
     { "id": "afrekenen", "nl": "Mag ik afrekenen?", "en": "Can I pay, please?", "who": "You" },
     { "id": "apart", "nl": "Kunnen we apart betalen?", "en": "Can we pay separately?", "who": "You" },
     { "id": "meenemen", "nl": "Voor hier of om mee te nemen?", "en": "For here or to take away?", "who": "Staff", "reply": { "nl": "Om mee te nemen, graag.", "en": "To take away, please." } }
+  ],
+  "dialogs": [
+    {
+      "id": "uit-eten",
+      "title": "Uit eten met het gezin",
+      "titleEn": "A family dinner out",
+      "setting": "Friday evening. You eat out with your partner and two children. You booked a table. One child has a nut allergy. The dialog runs from arriving to paying the bill.",
+      "roles": [{"id": "ober", "name": "Ober", "en": "waiter", "voice": "male"}, {"id": "jij", "name": "Jij", "en": "you"}],
+      "lines": [
+        {"who": "ober", "nl": "Goedenavond! Heeft u gereserveerd?", "en": "Good evening! Do you have a reservation?"},
+        {"who": "jij", "nl": "Ja, om zes uur. Op naam van De Vries.", "en": "Yes, at six o'clock. Under the name De Vries."},
+        {"who": "ober", "nl": "Even kijken. Ja, een tafel voor vier. Loopt u maar mee.", "en": "Let me see. Yes, a table for four. Follow me, please."},
+        {"who": "jij", "nl": "Mogen we bij het raam zitten?", "en": "Can we sit by the window?"},
+        {"who": "ober", "nl": "Natuurlijk. Hier is de kaart. Wat wilt u drinken?", "en": "Of course. Here is the menu. What would you like to drink?"},
+        {"who": "jij", "nl": "Voor mij een glas witte wijn, graag. En twee appelsapjes voor de kinderen.", "en": "A glass of white wine for me, please. And two apple juices for the children."},
+        {"who": "ober", "nl": "Komt eraan.", "en": "Coming right up."},
+        {"who": "ober", "nl": "Alstublieft. Weten jullie het al?", "en": "Here you are. Have you decided?"},
+        {"who": "jij", "nl": "Bijna. Heeft u een kindermenu?", "en": "Almost. Do you have a children's menu?"},
+        {"who": "ober", "nl": "Ja, achter op de kaart. Ze kunnen kiezen uit kipnuggets, een pannenkoek of pasta.", "en": "Yes, on the back of the menu. They can choose from chicken nuggets, a pancake or pasta."},
+        {"who": "jij", "nl": "Mijn zoon wil graag de pannenkoek.", "en": "My son would like the pancake."},
+        {"who": "ober", "nl": "En uw dochter?", "en": "And your daughter?"},
+        {"who": "jij", "nl": "Zij wil de pasta. Zitten daar noten in? Ze is allergisch voor noten.", "en": "She wants the pasta. Are there nuts in it? She's allergic to nuts."},
+        {"who": "ober", "nl": "Nee, daar zitten geen noten in. Ik zeg het ook even tegen de kok.", "en": "No, there are no nuts in it. I'll tell the chef as well."},
+        {"who": "jij", "nl": "Fijn, dank u.", "en": "Great, thank you."},
+        {"who": "ober", "nl": "En wat mag het voor u zijn?", "en": "And what can I get you?"},
+        {"who": "jij", "nl": "Ik wil graag de kipsaté met friet.", "en": "I'd like the chicken satay with fries."},
+        {"who": "ober", "nl": "Wilt u er een salade bij?", "en": "Would you like a salad with it?"},
+        {"who": "jij", "nl": "Ja, lekker.", "en": "Yes, nice."},
+        {"who": "ober", "nl": "Prima. Het eten komt zo.", "en": "Great. The food will be here soon."},
+        {"who": "ober", "nl": "Eet smakelijk!", "en": "Enjoy your meal!"},
+        {"who": "jij", "nl": "Dank u wel.", "en": "Thank you."},
+        {"who": "ober", "nl": "Is alles naar wens?", "en": "Is everything to your liking?"},
+        {"who": "jij", "nl": "Ja, heerlijk. Mag ik nog een glas water?", "en": "Yes, delicious. Could I have another glass of water?"},
+        {"who": "ober", "nl": "Natuurlijk. Willen de kinderen nog een toetje?", "en": "Of course. Would the children like a dessert?"},
+        {"who": "jij", "nl": "Ja, graag. Twee ijsjes. En voor mij een koffie.", "en": "Yes, please. Two ice creams. And a coffee for me."},
+        {"who": "jij", "nl": "Mogen we afrekenen?", "en": "Could we have the bill?"},
+        {"who": "ober", "nl": "Zeker. Wilt u pinnen?", "en": "Certainly. Would you like to pay by card?"},
+        {"who": "jij", "nl": "Ja, graag.", "en": "Yes, please."},
+        {"who": "ober", "nl": "Dat is dan zevenenvijftig euro.", "en": "That's fifty-seven euros, then."},
+        {"who": "jij", "nl": "Maak er maar zestig van.", "en": "Make it sixty."},
+        {"who": "ober", "nl": "Dank u wel! Nog een fijne avond.", "en": "Thank you! Have a nice evening."},
+        {"who": "jij", "nl": "Dank u, tot ziens!", "en": "Thanks, goodbye!"}
+      ]
+    }
   ]
 }

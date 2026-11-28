@@ -16,6 +16,7 @@ A small static site for practising A1–A2 Dutch for family life in the Netherla
 - **Reading practice** with messages like the ones from school and the class group chat.
 - **Het nieuws:** short practice texts in the style of easy-Dutch news, with questions. They are written for this site, not real reports.
 - **Dagboek:** a daily writing prompt and a checker for common learner mistakes, such as the verb in second place, heb or heeft, and liggen or leggen. Entries are saved per person, and Copy progress takes them along. The checker is in `js/journal.js`. It only flags patterns it is sure about, so it misses some mistakes.
+- **Dialogs:** longer conversations in two parts, for acting out. Each line has its own play button, so you can hear one phrase without playing the whole dialog. Play the whole dialog, or pick a part: the app then plays the other person and waits at each of your lines until you tap Next. You can turn the English on or off, and hide your own lines to practise from memory. The two parts use two different Google voices.
 - **Listening drills** for numbers, prices and times, with new items every round.
 
 Audio is recorded in advance with Google's Achernar voice (Google Cloud Text-to-Speech, Chirp 3 HD), so it sounds the same on every phone and plays even in Silent mode. Any line without a recording falls back to the device's own Dutch voice. Progress is saved in the browser, per person. To move progress between devices, use Settings → Copy progress.
@@ -49,9 +50,10 @@ After changing anything in `js/` or `css/`, run `node scripts/stamp.mjs`. It add
 
 `scripts/make-audio.mjs` sends each Dutch line to Google Cloud Text-to-Speech once and saves an MP3 in `audio/`, plus `audio/manifest.json`, which maps each line to its file. The script needs an API key in `GOOGLE_TTS_KEY` or in `~/.config/dutch-practice/google-tts-key`. Never commit the key.
 
-- The whole site is about 17,000 characters. Google's free allowance for this voice is 1 million characters a month, and billing must be turned on.
+- The whole site is about 36,000 characters, across both voices. Google's free allowance for this voice is 1 million characters a month, and billing must be turned on.
 - Run with `--prune` to delete recordings for lines that no longer exist.
 - To change the voice, edit `VOICE` at the top of the script and run it again. Every line is recorded again in the new voice.
+- Dialog roles can use a second voice. A role with `"voice": "male"` uses the voice listed under `EXTRA_VOICES` in `js/util.js`, which is Charon now. Its recordings sit under `voices` in the manifest.
 
 ## Publish with GitHub Pages
 

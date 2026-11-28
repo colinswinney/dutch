@@ -44,5 +44,48 @@
     { "id": "brood", "nl": "Een half brood, gesneden graag.", "en": "Half a loaf, sliced, please.", "who": "You" },
     { "id": "kaas", "nl": "Twee ons jonge kaas, graag.", "en": "200 grams of young cheese, please.", "who": "You" },
     { "id": "op", "nl": "Sorry, het is op.", "en": "Sorry, it's sold out.", "who": "Staff" }
+  ],
+  "dialogs": [
+    {
+      "id": "kaasboer",
+      "title": "Bij de kaasboer",
+      "titleEn": "At the cheese stall",
+      "setting": "Saturday at the market. You buy cheese for the week. The seller lets you taste, and asks the same quick questions as the counter in the supermarket.",
+      "roles": [{"id": "kaasboer", "name": "Kaasboer", "en": "cheese seller", "voice": "male"}, {"id": "jij", "name": "Jij", "en": "you"}],
+      "lines": [
+        {"who": "kaasboer", "nl": "Goedemorgen! Wie mag ik helpen?", "en": "Good morning! Who's next?"},
+        {"who": "jij", "nl": "Ik, denk ik. Goedemorgen!", "en": "Me, I think. Good morning!"},
+        {"who": "kaasboer", "nl": "Zegt u het maar.", "en": "Go ahead."},
+        {"who": "jij", "nl": "Ik wil graag een stuk jonge kaas.", "en": "I'd like a piece of young cheese."},
+        {"who": "kaasboer", "nl": "Jong of jong belegen?", "en": "Young or semi-matured?"},
+        {"who": "jij", "nl": "Wat is het verschil?", "en": "What's the difference?"},
+        {"who": "kaasboer", "nl": "Jong belegen is iets ouder. Hij is steviger en heeft meer smaak.", "en": "Semi-matured is a bit older. It's firmer and has more flavor."},
+        {"who": "kaasboer", "nl": "Wilt u even proeven?", "en": "Would you like a taste?"},
+        {"who": "jij", "nl": "Ja, graag.", "en": "Yes, please."},
+        {"who": "kaasboer", "nl": "Alstublieft. Dit is jong, en dit is jong belegen.", "en": "Here you go. This is young, and this is semi-matured."},
+        {"who": "jij", "nl": "Mmm, lekker. Ik neem de jong belegen.", "en": "Mmm, tasty. I'll take the semi-matured."},
+        {"who": "kaasboer", "nl": "Hoeveel mag het zijn?", "en": "How much would you like?"},
+        {"who": "jij", "nl": "Een pond, graag.", "en": "500 grams, please."},
+        {"who": "kaasboer", "nl": "Een pond. Mag het ietsje meer zijn?", "en": "500 grams. Is it OK if it's a little more?"},
+        {"who": "jij", "nl": "Ja hoor, prima.", "en": "Yes, that's fine."},
+        {"who": "kaasboer", "nl": "Wilt u hem gesneden?", "en": "Would you like it sliced?"},
+        {"who": "jij", "nl": "Ja, graag. Dat is makkelijk voor de broodtrommels.", "en": "Yes, please. That's easy for the lunch boxes."},
+        {"who": "kaasboer", "nl": "Doe ik. Anders nog iets?", "en": "Will do. Anything else?"},
+        {"who": "jij", "nl": "Heeft u ook geitenkaas?", "en": "Do you also have goat cheese?"},
+        {"who": "kaasboer", "nl": "Jazeker. Zachte of harde?", "en": "Certainly. Soft or hard?"},
+        {"who": "jij", "nl": "Zachte, graag. Een klein stukje.", "en": "Soft, please. A small piece."},
+        {"who": "kaasboer", "nl": "Is dit goed?", "en": "Is this OK?"},
+        {"who": "jij", "nl": "Ja, perfect.", "en": "Yes, perfect."},
+        {"who": "kaasboer", "nl": "Was dat alles?", "en": "Was that everything?"},
+        {"who": "jij", "nl": "Ja, dat was het.", "en": "Yes, that's it."},
+        {"who": "kaasboer", "nl": "Dan wordt het twaalf euro vijftig.", "en": "That comes to twelve euros fifty."},
+        {"who": "jij", "nl": "Kan ik pinnen?", "en": "Can I pay by card?"},
+        {"who": "kaasboer", "nl": "Natuurlijk. U kunt pinnen.", "en": "Of course. You can pay now."},
+        {"who": "kaasboer", "nl": "Wilt u de bon?", "en": "Would you like the receipt?"},
+        {"who": "jij", "nl": "Nee, hoeft niet.", "en": "No, no need."},
+        {"who": "kaasboer", "nl": "Alstublieft. Nog een fijne dag!", "en": "Here you go. Have a nice day!"},
+        {"who": "jij", "nl": "Dank u, insgelijks!", "en": "Thanks, you too!"}
+      ]
+    }
   ]
 }

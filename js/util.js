@@ -100,3 +100,9 @@ export function localDayNumber(date = new Date()) {
 export const speechKey = (text) => stripMarks(text).replace(/\s+/g, ' ').trim();
 
 export const TEST_PHRASE = 'Goedemorgen! Hoe gaat het met je?';
+
+// Voices a dialog role can ask for with "voice". Roles without one use the main voice in scripts/make-audio.mjs.
+export const EXTRA_VOICES = { male: 'nl-NL-Chirp3-HD-Charon' };
+
+// Identifies one line in one voice, so the same sentence said by two roles gets its own play buttons.
+export const playKey = (text, voice) => (voice ? `${voice}:${speechKey(text)}` : speechKey(text));

@@ -10,6 +10,8 @@ Open this folder in Claude Code and describe the situation. For example:
 
 > Add a reading to the school lesson: a message about the class party before the Christmas holiday.
 
+> Add a dialog to the restaurant lesson: ordering takeaway on the phone. About 25 lines.
+
 Claude writes the file, adds it to `lessons/index.json`, records the audio, and runs the checker.
 
 ## Doing it yourself
@@ -68,6 +70,23 @@ Claude writes the file, adds it to `lessons/index.json`, records the audio, and 
         { "q": "When is the show?", "options": ["May", "June", "July"], "answer": 1 }
       ]
     }
+  ],
+  "dialogs": [                      // optional: two-part conversations to act out
+    {
+      "id": "show-day",
+      "title": "Op de dag van de uitvoering",   // Dutch title, shown big
+      "titleEn": "On the day of the show",
+      "level": "A1",                             // optional: defaults to the lesson's level
+      "setting": "One or two sentences in English: where you are and who you talk to.",
+      "roles": [                                 // exactly two. The first one's lines sit on the left.
+        { "id": "meester", "name": "Meester Tom", "en": "dance teacher", "voice": "male" },  // "voice" is optional
+        { "id": "jij", "name": "Jij", "en": "you" }
+      ],
+      "lines": [
+        { "who": "meester", "nl": "Hoi! Is ze er klaar voor?", "en": "Hi! Is she ready?" },
+        { "who": "jij", "nl": "Ja, maar ze is een beetje zenuwachtig.", "en": "Yes, but she's a bit nervous." }
+      ]
+    }
   ]
 }
 ```
@@ -80,4 +99,6 @@ Claude writes the file, adds it to `lessons/index.json`, records the audio, and 
 - Hobby lessons can point their cards at the grammar lessons: `"note": "split-verbs/present"`. Then the grammar explanation opens right after the exercise.
 - Groups on the home page follow the order in `lessons/index.json`. A group appears where its first lesson is listed.
 - Give a card an `id` once people have practised it. Without one, editing the Dutch text resets its progress.
+- Dialog lines are separate from cards. They don't go into the exercises or spaced repetition. Keep each line to one or two short sentences, so playing one line stays useful.
+- A role without `"voice"` uses the main voice. `"voice": "male"` gives that role a second voice, so the two parts sound like two people. The voices are listed in `EXTRA_VOICES` in `js/util.js`.
 - Exercise types: `listen` (hear Dutch, pick the meaning), `respond` (hear a line, pick a reply; needs `reply`), `build` (word tiles), `speak` (say it, record yourself), `dictation` (type what you hear).

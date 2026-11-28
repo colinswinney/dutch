@@ -34,5 +34,40 @@
     { "id": "afdrogen", "nl": "Afdrogen en aankleden!", "en": "Dry off and get dressed!", "who": "You" },
     { "id": "schiet-op", "nl": "Schiet op, we zijn laat!", "en": "Hurry up, we're late!", "who": "You" },
     { "id": "goed-gedaan", "nl": "Goed gedaan! Ik ben trots op je.", "en": "Well done! I'm proud of you.", "who": "You" }
+  ],
+  "dialogs": [
+    {
+      "id": "na-de-zwemles",
+      "title": "Na de zwemles",
+      "titleEn": "After the swimming lesson",
+      "setting": "The lesson has just finished. Noor's swimming teacher tells you how she is doing, when she can take her diploma test, and what to bring.",
+      "roles": [{"id": "leraar", "name": "Zwemleraar Daan", "en": "swimming teacher", "voice": "male"}, {"id": "jij", "name": "Jij", "en": "you"}],
+      "lines": [
+        {"who": "leraar", "nl": "Hallo! Bent u de moeder van Noor?", "en": "Hello! Are you Noor's mother?"},
+        {"who": "jij", "nl": "Ja. Hallo! Hoe ging het vandaag?", "en": "Yes. Hello! How did it go today?"},
+        {"who": "leraar", "nl": "Heel goed. Ze zwemt al veel beter dan vorige maand.", "en": "Very well. She already swims much better than last month."},
+        {"who": "jij", "nl": "Echt? Ze vindt het water soms nog een beetje eng.", "en": "Really? She sometimes still finds the water a bit scary."},
+        {"who": "leraar", "nl": "Dat klopt, vooral onder water. Maar ze durft steeds meer.", "en": "That's right, especially under water. But she's getting braver and braver."},
+        {"who": "jij", "nl": "Wat moet ze nog oefenen?", "en": "What does she still need to practice?"},
+        {"who": "leraar", "nl": "Vooral watertrappelen. Dat moet ze vijftien seconden volhouden.", "en": "Mostly treading water. She has to keep it up for fifteen seconds."},
+        {"who": "jij", "nl": "En het zwemmen door het gat?", "en": "And swimming through the hole?"},
+        {"who": "leraar", "nl": "Dat gaat al goed. Ze zwemt onder water door het gat. Heel knap!", "en": "That's going well. She swims under water through the hole. Very good!"},
+        {"who": "jij", "nl": "Wanneer mag ze afzwemmen?", "en": "When can she take her diploma test?"},
+        {"who": "leraar", "nl": "Als het zo doorgaat, over twee maanden.", "en": "If it keeps going like this, in two months."},
+        {"who": "jij", "nl": "Mogen ouders dan kijken?", "en": "Can parents watch then?"},
+        {"who": "leraar", "nl": "Ja, bij het afzwemmen mag de hele familie kijken.", "en": "Yes, the whole family can watch the diploma test."},
+        {"who": "jij", "nl": "Leuk! Moet ze iets meenemen?", "en": "Fun! Does she need to bring anything?"},
+        {"who": "leraar", "nl": "Ze zwemt dan ook met kleren aan. Dus een oude broek, een shirt en schoenen.", "en": "She also swims with her clothes on. So old pants, a shirt and shoes."},
+        {"who": "jij", "nl": "Met schoenen? In het water?", "en": "With shoes? In the water?"},
+        {"who": "leraar", "nl": "Ja, dat hoort erbij. Zo leren kinderen wat ze moeten doen als ze in een sloot vallen.", "en": "Yes, that's part of it. That way children learn what to do if they fall into a ditch."},
+        {"who": "jij", "nl": "Dat is slim, met al het water hier.", "en": "That's smart, with all the water here."},
+        {"who": "leraar", "nl": "Precies. Kunt u volgende week om half vijf? Dan is er een extra les.", "en": "Exactly. Can you make it at four thirty next week? There's an extra lesson then."},
+        {"who": "jij", "nl": "Half vijf. Ja, dat lukt.", "en": "Four thirty. Yes, that works."},
+        {"who": "leraar", "nl": "Mooi. En vergeet haar badmuts niet. Die lag vandaag nog in de kleedkamer.", "en": "Great. And don't forget her swim cap. It was left in the changing room today."},
+        {"who": "jij", "nl": "Oei! Dank u. Ik haal hem meteen op.", "en": "Oops! Thanks. I'll go and get it right away."},
+        {"who": "leraar", "nl": "Graag gedaan. Tot volgende week!", "en": "You're welcome. See you next week!"},
+        {"who": "jij", "nl": "Tot volgende week!", "en": "See you next week!"}
+      ]
+    }
   ]
 }

@@ -535,7 +535,7 @@ audio { inline-size: 100%; margin-top: 0.5rem; }
   bottom: 0;
   z-index: 10;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   padding: 0.3rem max(6px, env(safe-area-inset-right, 0px)) calc(0.3rem + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px));
   background: color-mix(in oklab, var(--bg) 80%, transparent);
   backdrop-filter: blur(14px) saturate(150%);
@@ -559,7 +559,7 @@ audio { inline-size: 100%; margin-top: 0.5rem; }
   -webkit-user-select: none;
   user-select: none;
 }
-.tabbar .icon { inline-size: 1.4rem; block-size: 1.4rem; padding: 0.15rem 0.95rem; border-radius: 99px; box-sizing: content-box; fill: currentColor; }
+.tabbar .icon { inline-size: 1.4rem; block-size: 1.4rem; padding: 0.15rem 0.8rem; border-radius: 99px; box-sizing: content-box; fill: currentColor; }
 .tabbar a[aria-current="page"] { color: var(--accent); }
 .tabbar a[aria-current="page"] .icon { background: var(--accent-soft); }
 body.has-tabbar .wrap { padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); }
@@ -675,3 +675,53 @@ legend + * { clear: left; }
 .drill-reading { margin-block: 0 0.75rem; }
 .drill-reading > p { margin-top: 0; }
 .card[id] { scroll-margin-top: 5rem; }
+
+/* Narrow phones: six tabs only fit with tighter pills and labels. */
+@media (max-width: 24rem) {
+  .tabbar { padding-inline: 2px; }
+  .tabbar a { font-size: 0.7rem; }
+  .tabbar .icon { padding-inline: 0.45rem; }
+}
+
+/* ---------- Dialogs ---------- */
+.dialog-setup .parts { margin: 0; padding: 0; border: 0; background: none; }
+.toggles .btn { padding-inline: 0.95rem; }
+.btn-small { min-block-size: var(--target); padding: 0.35rem 0.85rem; font-size: 0.95rem; }
+
+.dialog-script { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.75rem; }
+.bubble {
+  --bubble: var(--accent-soft);
+  inline-size: fit-content;
+  max-inline-size: min(36rem, 92%);
+  padding: 0.7rem 0.9rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius) var(--radius) var(--radius) 6px;
+  background: var(--bubble);
+  scroll-margin-block: 6rem 9rem;
+  transition: box-shadow 200ms var(--ease-out);
+}
+.bubble[data-side="end"] {
+  --bubble: color-mix(in oklab, var(--orange) 16%, var(--surface-strong));
+  margin-inline-start: auto;
+  border-radius: var(--radius) var(--radius) 6px var(--radius);
+}
+.bubble .who { display: block; margin-bottom: 0.3rem; }
+.bubble.is-mine .who::after { content: " · you"; }
+.bubble[aria-current] { box-shadow: 0 0 0 3px var(--accent), var(--shadow); }
+.bubble .icon-btn { background: var(--surface-strong); }
+.bubble .line .nl { font-size: 1.15rem; }
+
+.dialog-script[data-english="false"] .en { display: none; }
+.reveal { display: none; justify-self: start; margin-top: 0.4rem; }
+.dialog-script[data-hide="true"] .is-mine:not(.is-revealed) .nl { display: none; }
+.dialog-script[data-hide="true"] .is-mine:not(.is-revealed) .en { display: block; }
+.dialog-script[data-hide="true"] .is-mine:not(.is-revealed) .reveal { display: inline-flex; }
+
+.dialog-status:empty { display: none; }
+.btn[hidden] { display: none; }
+.dialog-bar { margin-top: 0.5rem; }
+.dialog-bar .btn-quiet { flex: 1 1 auto; min-block-size: var(--target); padding-inline: 0.9rem; font-size: 1rem; white-space: nowrap; }
+.dialog-bar .btn:not(.btn-quiet) { flex: 1 1 12rem; }
+/* The dialog bar can be two rows tall, so keyboard focus scrolls clear of it. */
+html:has(.dialog-bar) { scroll-padding-bottom: calc(10rem + env(safe-area-inset-bottom, 0px)); }
+.bubble .nl:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }

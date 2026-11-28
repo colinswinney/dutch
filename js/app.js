@@ -5,6 +5,7 @@ import { buildSession, renderExercise, setLessons } from './exercises.js';
 import { DRILLS } from './drills.js';
 import { PROMPTS, checkDutch } from './journal.js';
 import { icon, playRow, audioPlayer, miniPlay, dutchLine, withTransition, announce, furtherReading } from './ui.js';
+import { dialogView } from './dialog.js';
 
 const main = document.getElementById('main');
 const lessons = [];
@@ -324,6 +325,7 @@ function showDrills() {
 const TABS = [
   ['home', '#/', 'Home', 'home'],
   ['lessons', '#/lessons', 'Lessons', 'book'],
+  ['dialogs', '#/dialogs', 'Dialogs', 'chat'],
   ['drills', '#/drills', 'Drills', 'headphones'],
   ['write', '#/write', 'Dagboek', 'pencil'],
   ['settings', '#/settings', 'Settings', 'gear'],
@@ -334,10 +336,10 @@ tabbar.replaceChildren(...TABS.map(([id, href, label, glyph]) => h('a', { href, 
 // Practice rounds, drills and readings have their own bottom bar and a back link, so the tab bar steps aside there.
 function updateNav() {
   const name = location.hash.replace(/^#\/?/, '').split('/')[0];
-  const focused = ['practice', 'drill', 'read'].includes(name);
+  const focused = ['practice', 'drill', 'read', 'dialog'].includes(name);
   tabbar.hidden = focused;
   document.body.classList.toggle('has-tabbar', !focused);
-  const current = { '': 'home', lesson: 'lessons', lessons: 'lessons', drills: 'drills', write: 'write', settings: 'settings' }[name];
+  const current = { '': 'home', lesson: 'lessons', lessons: 'lessons', dialogs: 'dialogs', drills: 'drills', write: 'write', settings: 'settings' }[name];
   for (const link of tabbar.querySelectorAll('a')) {
     if (link.dataset.tab === current) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -363,6 +365,7 @@ function showLesson(id, noteId) {
         h('a', { class: 'btn btn-big btn-block', href: `#/practice/${lesson.id}` }, 'Practise this lesson', icon('arrow')),
         s ? h('p', { class: 'note', style: 'margin:0.5rem 0 0' }, `${s.learned} learned · ${s.due} to review · ${s.fresh} new`) : null,
       ),
+      lesson.dialogs?.length ? [h('h2', {}, 'Dialogs'), h('ul', { class: 'lesson-list' }, lesson.dialogs.map((d) => dialogTile(lesson, d)))] : null,
       lesson.readings?.length
         ? [
             h('h2', {}, 'Reading practice'),
@@ -704,6 +707,57 @@ function showReading(lessonId, readingId) {
     h('h2', {}, 'Questions'),
     score,
     form,
+  ]);
+}
+
+/* ---------- Dialogs ---------- */
+function dialogTile(lesson, dialog, { showLesson = false } = {}) {
+  return h(
+    'li',
+    {},
+    h(
+      'a',
+      { class: 'lesson-link', href: `#/dialog/${lesson.id}/${dialog.id}` },
+      h('span', { class: 'eyebrow', style: 'margin:0' }, `${dialog.level ?? lesson.level}${showLesson ? ` · ${lesson.titleNl}` : ''}`),
+      h('span', { class: 't-nl', lang: 'nl' }, dialog.title),
+      h('span', { class: 't-en' }, dialog.titleEn),
+      h('span', { class: 'meta' }, `${dialog.lines.length} lines · `, h('span', { lang: 'nl' }, dialog.roles[0].name), ' and ', h('span', { lang: 'nl' }, dialog.roles[1].name)),
+    ),
+  );
+}
+
+function showDialogs() {
+  const withDialogs = lessons.filter((l) => l.dialogs?.length);
+  render('Dialogs', [
+    h('span', { class: 'eyebrow' }, 'Speaking'),
+    pageTitle('Dialogs'),
+    h(
+      'p',
+      { class: 'lede' },
+      'Longer conversations in two parts. Read them out loud with someone, or pick a part and let the app play the other person.',
+    ),
+    h('ul', { class: 'lesson-list' }, withDialogs.flatMap((l) => l.dialogs.map((d) => dialogTile(l, d, { showLesson: true })))),
+  ]);
+}
+
+function showDialog(lessonId, dialogId) {
+  const lesson = lessonsById.get(lessonId);
+  const dialog = lesson?.dialogs?.find((d) => d.id === dialogId);
+  if (!dialog) return showNotFound();
+  render(dialog.title, [
+    backLink('#/dialogs', 'All dialogs'),
+    h('span', { class: 'eyebrow' }, `Dialog · ${dialog.level ?? lesson.level} · ${dialog.lines.length} lines`),
+    pageTitle(dialog.title, true),
+    h('p', { class: 'lede' }, dialog.titleEn),
+    h('p', {}, dialog.setting),
+    h(
+      'p',
+      { class: 'note' },
+      dialog.roles.map((r, i) => [i ? ' · ' : '', h('strong', { lang: 'nl' }, r.name), r.en ? `: ${r.en}` : '']),
+      ' · ',
+      h('a', { href: `#/lesson/${lesson.id}` }, `Phrases: ${lesson.titleNl}`),
+    ),
+    dialogView(dialog),
   ]);
 }
 
@@ -1077,6 +1131,10 @@ function route() {
       return showDrills();
     case 'read':
       return showReading(a, b);
+    case 'dialogs':
+      return showDialogs();
+    case 'dialog':
+      return showDialog(a, b);
     case 'settings':
       return showSettings();
     case 'write':

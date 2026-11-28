@@ -90,5 +90,41 @@
         { "q": "What happens after the finish?", "options": ["Coffee together in the clubhouse", "A team photo", "A prize ceremony"], "answer": 0 }
       ]
     }
+  ],
+  "dialogs": [
+    {
+      "id": "samen-hardlopen",
+      "title": "Samen hardlopen",
+      "titleEn": "Running together",
+      "level": "A1 → A2",
+      "setting": "You meet your neighbor in the street in your running clothes. You plan a run together for Saturday. Neighbors say je to each other.",
+      "roles": [{"id": "mark", "name": "Buurman Mark", "en": "neighbor", "voice": "male"}, {"id": "jij", "name": "Jij", "en": "you"}],
+      "lines": [
+        {"who": "mark", "nl": "Hé, hoi! Ga je hardlopen?", "en": "Hey, hi! Are you going for a run?"},
+        {"who": "jij", "nl": "Ja, ik loop elke dinsdag en zaterdag. Loop jij ook hard?", "en": "Yes, I run every Tuesday and Saturday. Do you run too?"},
+        {"who": "mark", "nl": "Ja, maar meestal alleen. Dat is soms een beetje saai.", "en": "Yes, but usually on my own. That gets a bit boring sometimes."},
+        {"who": "jij", "nl": "Zullen we zaterdag samen hardlopen?", "en": "Shall we go for a run together on Saturday?"},
+        {"who": "mark", "nl": "Leuk! Hoe ver loop je meestal?", "en": "Great! How far do you usually run?"},
+        {"who": "jij", "nl": "Ongeveer vijf kilometer. En jij?", "en": "About five kilometers. And you?"},
+        {"who": "mark", "nl": "Ik loop meestal tien kilometer. Ik train voor een halve marathon.", "en": "I usually run ten kilometers. I'm training for a half marathon."},
+        {"who": "jij", "nl": "Tien kilometer! Dat is te ver voor mij.", "en": "Ten kilometers! That's too far for me."},
+        {"who": "mark", "nl": "Geen probleem. We lopen samen vijf, en daarna loop ik nog een rondje.", "en": "No problem. We'll run five together, and then I'll do another loop."},
+        {"who": "jij", "nl": "Goed plan. Maar ik loop niet zo snel.", "en": "Good plan. But I don't run very fast."},
+        {"who": "mark", "nl": "Dat maakt niet uit. We lopen rustig, dan kunnen we kletsen.", "en": "That doesn't matter. We'll take it slow, so we can chat."},
+        {"who": "jij", "nl": "Hoe laat wil je gaan?", "en": "What time do you want to go?"},
+        {"who": "mark", "nl": "Om acht uur? Dan is het nog rustig in het park.", "en": "At eight? The park is still quiet then."},
+        {"who": "jij", "nl": "Acht uur is een beetje vroeg op zaterdag. Kan het ook om half negen?", "en": "Eight is a bit early on a Saturday. Could we make it eight thirty?"},
+        {"who": "mark", "nl": "Prima, half negen. Waar spreken we af?", "en": "Fine, eight thirty. Where shall we meet?"},
+        {"who": "jij", "nl": "Bij de ingang van het park, bij de brug.", "en": "At the entrance to the park, by the bridge."},
+        {"who": "mark", "nl": "Top. En als het regent?", "en": "Great. And if it rains?"},
+        {"who": "jij", "nl": "Dan lopen we toch! Een beetje regen is niet erg.", "en": "Then we run anyway! A little rain doesn't matter."},
+        {"who": "mark", "nl": "Haha, echt Nederlands!", "en": "Ha ha, very Dutch!"},
+        {"who": "jij", "nl": "Ik moet wel eerst even rekken. Dat vergeet ik altijd.", "en": "I do need to stretch first, though. I always forget."},
+        {"who": "mark", "nl": "Ik ook. Zullen we na afloop koffie drinken?", "en": "Me too. Shall we get a coffee afterwards?"},
+        {"who": "jij", "nl": "Ja, gezellig! Er is een leuk café bij het park.", "en": "Yes, that'd be nice! There's a lovely café by the park."},
+        {"who": "mark", "nl": "Dan zie ik je zaterdag om half negen.", "en": "See you Saturday at eight thirty, then."},
+        {"who": "jij", "nl": "Tot zaterdag!", "en": "See you Saturday!"}
+      ]
+    }
   ]
 }

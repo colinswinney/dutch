@@ -1,4 +1,4 @@
-import { stripMarks, speechKey } from './util.js';
+import { stripMarks, speechKey, playKey } from './util.js';
 import { store } from './store.js';
 
 const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
@@ -30,6 +30,7 @@ export function dutchVoices() {
 
 /* ---------- Recorded Google audio, made by scripts/make-audio.mjs ---------- */
 let recordings = {};
+let voiceRecordings = {};
 let recordingVoice = '';
 const player = new Audio();
 player.preload = 'auto';
@@ -41,6 +42,7 @@ export async function loadRecordings() {
     if (!res.ok) return;
     const data = await res.json();
     recordings = data.files ?? {};
+    voiceRecordings = Object.fromEntries(Object.entries(data.voices ?? {}).map(([id, v]) => [id, v.files ?? {}]));
     recordingVoice = (data.voice ?? '').split('-').pop();
   } catch {
     // No recordings published: the device voice covers everything.
@@ -48,7 +50,9 @@ export async function loadRecordings() {
 }
 
 export const hasRecordings = () => Object.keys(recordings).length > 0;
-export const hasRecording = (text) => Boolean(recordings[speechKey(text)]);
+// A role's own voice first, then the main voice, so a dialog line never drops to the device voice while a recording exists.
+const recordingFor = (text, voice) => (voice && voiceRecordings[voice]?.[speechKey(text)]) || recordings[speechKey(text)];
+export const hasRecording = (text, voice) => Boolean(recordingFor(text, voice));
 
 /* ---------- Playback state, for play/pause buttons and the reading player ---------- */
 // What is playing now: a recording (seekable) or the device voice (stop only).
@@ -76,13 +80,17 @@ export const hasTts = () => hasRecordings() || dutchVoices().length > 0;
 
 const rateFor = (slow) => ((store.settings.rate ?? 0.95) / 0.95) * (slow ? 0.7 : 1);
 
+// Resolves with why the line stopped: "ended", "pause", "error" or "blocked". A dialog only moves on after "ended".
 function playRecording(file, slow, key) {
   stopSpeaking();
   current = { key, voice: false, slow };
   return new Promise((resolve) => {
-    const done = () => {
+    const done = (event) => {
+      // The pause from stopping the previous line arrives after play() has already started this one.
+      if (event?.type === 'pause' && !player.paused) return;
       for (const type of ['ended', 'error', 'pause']) player.removeEventListener(type, done);
-      resolve();
+      // At the natural end the browser fires pause before ended, with ended already true.
+      resolve(event?.type === 'pause' && player.ended ? 'ended' : (event?.type ?? 'blocked'));
     };
     player.src = `audio/${file}`;
     // The speed setting is relative to Normal (0.95), so recordings follow it too.
@@ -176,8 +184,8 @@ export function stopSpeaking() {
 }
 
 // Play, pause or carry on. A paused recording resumes where it stopped; the device voice can only stop.
-export function togglePlay(text, { slow = false } = {}) {
-  const key = speechKey(text);
+export function togglePlay(text, { slow = false, voice } = {}) {
+  const key = playKey(text, voice);
   if (current.key === key) {
     if (current.voice && synth?.speaking) {
       synth.cancel();
@@ -192,7 +200,7 @@ export function togglePlay(text, { slow = false } = {}) {
       return player.play().catch(() => {});
     }
   }
-  return speak(text, { slow });
+  return speak(text, { slow, voice });
 }
 
 export function seekTo(seconds) {
@@ -213,14 +221,14 @@ export function setSlow(slow) {
 // Plays the Google recording when there is one. Otherwise speaks with the device voice,
 // sentence by sentence: Chrome cuts off single utterances that run past about 15 seconds.
 // If a voice does not start, the next Dutch voice gets a turn. Network voices such as Google's get longer.
-export function speak(text, { slow = false } = {}) {
-  const key = speechKey(text);
-  const file = recordings[key];
+export function speak(text, { slow = false, voice } = {}) {
+  const key = playKey(text, voice);
+  const file = recordingFor(text, voice);
   if (file) return playRecording(file, slow, key);
   const queue = voiceQueue();
   if (!synth || !queue.length) {
     lastReport = 'No Dutch voice could play.';
-    return Promise.resolve();
+    return Promise.resolve('error');
   }
   // Safari can drop an utterance queued straight after cancel(), so only cancel when something is playing.
   if (synth.speaking || synth.pending) synth.cancel();
@@ -233,18 +241,21 @@ export function speak(text, { slow = false } = {}) {
 
   return new Promise((resolve) => {
     let settled = false;
-    const finish = () => {
+    const finish = (reason = 'ended') => {
       if (!settled) {
         settled = true;
-        resolve();
+        resolve(reason);
         emit();
       }
     };
+    // Cancelling a voice that never started fires its onerror, which must not end the line for the next voice.
+    let active = 0;
     const attempt = (index) => {
+      active = index;
       const voice = queue[index];
       if (!voice) {
         lastReport = 'None of the Dutch voices on this device started playing.';
-        finish();
+        finish('error');
         return;
       }
       let started = false;
@@ -259,8 +270,8 @@ export function speak(text, { slow = false } = {}) {
           emit();
         };
         if (i === parts.length - 1) {
-          u.onend = finish;
-          u.onerror = finish;
+          u.onend = () => active === index && finish('ended');
+          u.onerror = () => active === index && finish('error');
         }
         synth.speak(u);
       });
