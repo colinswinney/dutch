@@ -1,0 +1,158 @@
+{
+  "id": "onregelmatig",
+  "group": "Dutch class",
+  "title": "Irregular verbs: learn them in groups",
+  "titleNl": "Onregelmatige werkwoorden",
+  "level": "A1 → A2",
+  "intro": "From the class list “Onregelmatige werkwoorden op alfabet”. That list has hundreds of verbs. This lesson picks the ones you need most and puts them in groups that change the same way, so they're easier to remember.",
+  "preferredMode": "build",
+  "notes": [
+    {
+      "id": "drie-vormen",
+      "title": "1. Learn three forms: zwemmen, zwom, gezwommen",
+      "body": [
+        "For each irregular verb, learn three forms: the verb, the one-word past, and the past form with hebben or zijn. The class list also shows the one-word past for more than one person: ik [zwom], wij [zwommen].",
+        "When you talk, you mostly need the last form: ik heb [gezwommen]. You hear the one-word past in stories, and all the time for zijn and hebben: was, had.",
+        "Most of these verbs follow a pattern in their vowels. The notes below show the biggest groups."
+      ],
+      "examples": [
+        { "nl": "Ik [zwem]. Ik [zwom]. Ik heb [gezwommen].", "en": "I swim. I swam. I have swum." },
+        { "nl": "Wij [zwommen] elke zaterdag.", "en": "We swam every Saturday." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 6: Strong verbs", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_6#Strong_verbs" }
+      ]
+    },
+    {
+      "id": "ij-ee",
+      "title": "2. ij, ee, e: schrijven, schreef, geschreven",
+      "body": [
+        "Verbs with [ij] get [ee] in the one-word past and [e] in the past form.",
+        "blijven, bleef, gebleven. kijken, keek, gekeken. krijgen, kreeg, gekregen. rijden, reed, gereden. schrijven, schreef, geschreven. begrijpen, begreep, begrepen."
+      ],
+      "examples": [
+        { "nl": "Ik heb een brief [geschreven].", "en": "I wrote a letter." },
+        { "nl": "We [bleven] thuis.", "en": "We stayed at home." },
+        { "nl": "Ik heb een cadeautje [gekregen].", "en": "I got a present." }
+      ]
+    },
+    {
+      "id": "ie-oo",
+      "title": "3. ie or ui, oo, o: kiezen, koos, gekozen",
+      "body": [
+        "Verbs with [ie] or [ui] get [oo] in the one-word past and [o] in the past form.",
+        "kiezen, koos, gekozen. vliegen, vloog, gevlogen. bieden, bood, geboden. verliezen, verloor, verloren. sluiten, sloot, gesloten. ruiken, rook, geroken."
+      ],
+      "examples": [
+        { "nl": "Welke heb je [gekozen]?", "en": "Which one did you choose?" },
+        { "nl": "De winkel [sloot] om zes uur.", "en": "The shop closed at six." }
+      ]
+    },
+    {
+      "id": "i-o",
+      "title": "4. i, o, o: drinken, dronk, gedronken",
+      "body": [
+        "Verbs with [i] get [o] in both the one-word past and the past form.",
+        "drinken, dronk, gedronken. beginnen, begon, begonnen. vinden, vond, gevonden. zingen, zong, gezongen. winnen, won, gewonnen. Zwemmen has an e, but it goes the same way: zwom, gezwommen."
+      ],
+      "examples": [
+        { "nl": "Wat heb je [gedronken]?", "en": "What did you drink?" },
+        { "nl": "Ons team heeft [gewonnen]!", "en": "Our team won!" }
+      ]
+    },
+    {
+      "id": "e-a",
+      "title": "5. e, a, then e or o: eten, at, gegeten",
+      "body": [
+        "Verbs with [e] get [a] in the one-word past.",
+        "Some keep the e in the past form: eten, at, gegeten. lezen, las, gelezen. geven, gaf, gegeven. vergeten, vergat, vergeten.",
+        "Others get an o: spreken, sprak, gesproken. breken, brak, gebroken. nemen, nam, genomen. Komen also belongs here: kwam, gekomen."
+      ],
+      "examples": [
+        { "nl": "Heb je het boek al [gelezen]?", "en": "Have you read the book yet?" },
+        { "nl": "Ik heb de bus [genomen].", "en": "I took the bus." }
+      ]
+    },
+    {
+      "id": "ie-past",
+      "title": "6. A one-word past with ie: slapen, sliep, geslapen",
+      "body": [
+        "These verbs get [ie] or [i] in the one-word past. The past form sounds like the verb again, with ge- in front.",
+        "slapen, sliep, geslapen. lopen, liep, gelopen. vallen, viel, gevallen. laten, liet, gelaten. roepen, riep, geroepen. hangen, hing, gehangen. houden, hield, gehouden. gaan, ging, gegaan."
+      ],
+      "examples": [
+        { "nl": "Ik heb slecht [geslapen].", "en": "I slept badly." },
+        { "nl": "Ze is van haar fiets [gevallen].", "en": "She fell off her bike." }
+      ]
+    },
+    {
+      "id": "apart",
+      "title": "7. The odd ones: learn them by heart",
+      "body": [
+        "These everyday verbs don't fit a group. Learn them as words.",
+        "zijn, was, geweest. hebben, had, gehad. doen, deed, gedaan. zien, zag, gezien. staan, stond, gestaan. zitten, zat, gezeten. liggen, lag, gelegen.",
+        "Some end in -cht: kopen, kocht, gekocht. zoeken, zocht, gezocht. denken, dacht, gedacht. brengen, bracht, gebracht.",
+        "And a few more: weten, wist, geweten. zeggen, zei, gezegd. vragen, vroeg, gevraagd. kunnen, kon, gekund."
+      ],
+      "examples": [
+        { "nl": "Ik [dacht] dat het dinsdag was.", "en": "I thought it was Tuesday." },
+        { "nl": "Ik [wist] het niet.", "en": "I didn't know." }
+      ]
+    },
+    {
+      "id": "split",
+      "title": "8. Split verbs change like the main verb",
+      "body": [
+        "A split verb changes the same way as the verb inside it. If you know komen, kwam, gekomen, you also know aankomen: kwam aan, [aangekomen].",
+        "In the one-word past, the front part goes to the end, just like in the present: ze [stond] om zeven uur [op].",
+        "In the past form, ge- goes in the middle: afspreken, [afgesproken]. opstaan, [opgestaan]. meenemen, [meegenomen]."
+      ],
+      "examples": [
+        { "nl": "De trein is om tien uur [aangekomen].", "en": "The train arrived at ten." },
+        { "nl": "Ze [stond] om zeven uur [op].", "en": "She got up at seven." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 10: Separable verbs", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_10#Grammatica_10-1_~_Separable_verbs" }
+      ]
+    }
+  ],
+  "cards": [
+    { "id": "gezwommen", "nl": "Ik heb vanochtend gezwommen.", "en": "I went swimming this morning.", "alts": ["Vanochtend heb ik gezwommen."], "rule": "zwemmen, zwom, gezwommen.", "note": "drie-vormen" },
+    { "id": "geschreven", "nl": "Ik heb een brief aan de school geschreven.", "en": "I wrote a letter to the school.", "rule": "schrijven, schreef, geschreven.", "note": "ij-ee" },
+    { "id": "gebleven", "nl": "We zijn het hele weekend thuis gebleven.", "en": "We stayed at home all weekend.", "rule": "blijven, bleef, gebleven, with zijn.", "note": "ij-ee" },
+    { "id": "gekeken", "nl": "Hebben jullie naar de wedstrijd gekeken?", "en": "Did you watch the match?", "reply": { "nl": "Ja, het was heel spannend!", "en": "Yes, it was really exciting!" }, "rule": "kijken, keek, gekeken.", "note": "ij-ee" },
+    { "id": "gekregen", "nl": "Ik heb een mooi cadeau gekregen.", "en": "I got a lovely present.", "rule": "krijgen, kreeg, gekregen.", "note": "ij-ee" },
+    { "id": "begrepen", "nl": "Ik heb het niet begrepen.", "en": "I didn't understand it.", "reply": { "nl": "Geen probleem, ik leg het nog een keer uit.", "en": "No problem, I'll explain it again." }, "rule": "begrijpen, begreep, begrepen. It starts with be-, so no ge-.", "note": "ij-ee" },
+    { "id": "gekozen", "nl": "Welke heb je gekozen?", "en": "Which one did you choose?", "reply": { "nl": "De rode.", "en": "The red one." }, "rule": "kiezen, koos, gekozen.", "note": "ie-oo" },
+    { "id": "gevlogen", "nl": "We zijn naar Spanje gevlogen.", "en": "We flew to Spain.", "rule": "vliegen, vloog, gevlogen. Flying to a place: zijn.", "note": "ie-oo" },
+    { "id": "verloren", "nl": "Ik heb mijn portemonnee verloren.", "en": "I lost my wallet.", "rule": "verliezen, verloor, verloren. It starts with ver-, so no ge-.", "note": "ie-oo" },
+    { "id": "sloot", "nl": "De winkel sloot om zes uur.", "en": "The shop closed at six.", "alts": ["Om zes uur sloot de winkel."], "rule": "sluiten, sloot, gesloten.", "note": "ie-oo" },
+    { "id": "gedronken", "nl": "Wat heb je gedronken?", "en": "What did you drink?", "reply": { "nl": "Een kopje thee.", "en": "A cup of tea." }, "rule": "drinken, dronk, gedronken.", "note": "i-o" },
+    { "id": "begonnen", "nl": "De film is om acht uur begonnen.", "en": "The movie started at eight.", "rule": "beginnen, begon, begonnen, with zijn.", "note": "i-o" },
+    { "id": "gevonden", "nl": "Heb je je telefoon gevonden?", "en": "Did you find your phone?", "reply": { "nl": "Ja, hij lag onder de bank!", "en": "Yes, it was under the couch!" }, "rule": "vinden, vond, gevonden.", "note": "i-o" },
+    { "id": "gezongen", "nl": "De kinderen hebben een liedje gezongen.", "en": "The children sang a song.", "rule": "zingen, zong, gezongen.", "note": "i-o" },
+    { "id": "gewonnen", "nl": "Ons team heeft gewonnen!", "en": "Our team won!", "reply": { "nl": "Wat goed! Gefeliciteerd!", "en": "Great! Congratulations!" }, "rule": "winnen, won, gewonnen.", "note": "i-o" },
+    { "id": "gegeten", "nl": "We hebben pannenkoeken gegeten.", "en": "We ate pancakes.", "rule": "eten, at, gegeten.", "note": "e-a" },
+    { "id": "las", "nl": "Gisteren las ik een boek.", "en": "Yesterday I read a book.", "alts": ["Ik las gisteren een boek."], "rule": "lezen, las, gelezen.", "note": "e-a" },
+    { "id": "gegeven", "nl": "Mijn zus heeft me een boek gegeven.", "en": "My sister gave me a book.", "rule": "geven, gaf, gegeven.", "note": "e-a" },
+    { "id": "vergeten", "nl": "Ik ben het helemaal vergeten.", "en": "I completely forgot.", "rule": "vergeten, vergat, vergeten. It stays the same.", "note": "e-a" },
+    { "id": "gesproken", "nl": "Heb je met de docent gesproken?", "en": "Did you talk to the teacher?", "reply": { "nl": "Ja, na de les.", "en": "Yes, after class." }, "rule": "spreken, sprak, gesproken.", "note": "e-a" },
+    { "id": "gebroken", "nl": "Hij heeft zijn arm gebroken.", "en": "He broke his arm.", "rule": "breken, brak, gebroken.", "note": "e-a" },
+    { "id": "genomen", "nl": "Ik heb de bus genomen.", "en": "I took the bus.", "rule": "nemen, nam, genomen.", "note": "e-a" },
+    { "id": "kwam", "nl": "Hoe laat kwam je thuis?", "en": "What time did you get home?", "reply": { "nl": "Om elf uur.", "en": "At eleven." }, "rule": "komen, kwam, gekomen.", "note": "e-a" },
+    { "id": "geslapen", "nl": "Ik heb heel slecht geslapen.", "en": "I slept really badly.", "rule": "slapen, sliep, geslapen.", "note": "ie-past" },
+    { "id": "gevallen", "nl": "Ze is van haar fiets gevallen.", "en": "She fell off her bike.", "rule": "vallen, viel, gevallen, with zijn.", "note": "ie-past" },
+    { "id": "liepen", "nl": "We liepen samen naar school.", "en": "We walked to school together.", "rule": "lopen, liep, gelopen. More than one person: liepen.", "note": "ie-past" },
+    { "id": "gehangen", "nl": "Ik heb je jas aan de kapstok gehangen.", "en": "I hung your coat on the coat rack.", "rule": "hangen, hing, gehangen.", "note": "ie-past" },
+    { "id": "ging", "nl": "Ik ging gisteren naar de markt.", "en": "I went to the market yesterday.", "alts": ["Gisteren ging ik naar de markt."], "rule": "gaan, ging, gegaan.", "note": "ie-past" },
+    { "id": "gezegd", "nl": "Wat heeft de juf gezegd?", "en": "What did the teacher say?", "reply": { "nl": "Dat er morgen geen school is.", "en": "That there's no school tomorrow." }, "rule": "zeggen, zei, gezegd.", "note": "apart" },
+    { "id": "dacht", "nl": "Ik dacht dat het dinsdag was.", "en": "I thought it was Tuesday.", "rule": "denken, dacht, gedacht.", "note": "apart" },
+    { "id": "wist", "nl": "Ik wist het niet.", "en": "I didn't know.", "rule": "weten, wist, geweten.", "note": "apart" },
+    { "id": "gekocht", "nl": "Wat heb je op de markt gekocht?", "en": "What did you buy at the market?", "reply": { "nl": "Kaas en bloemen.", "en": "Cheese and flowers." }, "rule": "kopen, kocht, gekocht.", "note": "apart" },
+    { "id": "gebracht", "nl": "Ik heb de kinderen naar school gebracht.", "en": "I took the kids to school.", "rule": "brengen, bracht, gebracht.", "note": "apart" },
+    { "id": "gezeten", "nl": "We hebben de hele dag binnen gezeten.", "en": "We sat inside all day.", "rule": "zitten, zat, gezeten.", "note": "apart" },
+    { "id": "aangekomen", "nl": "De trein is om tien uur aangekomen.", "en": "The train arrived at ten.", "rule": "aankomen goes like komen: aangekomen, with zijn.", "note": "split" },
+    { "id": "afgesproken", "nl": "We hebben om drie uur afgesproken.", "en": "We arranged to meet at three.", "rule": "afspreken goes like spreken: afgesproken.", "note": "split" },
+    { "id": "stond-op", "nl": "Ze stond om zeven uur op.", "en": "She got up at seven.", "alts": ["Om zeven uur stond ze op."], "rule": "opstaan goes like staan: stond. In the one-word past, op still goes to the end.", "note": "split" }
+  ]
+}

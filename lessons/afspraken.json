@@ -1,0 +1,205 @@
+{
+  "id": "afspraken",
+  "group": "Dutch class",
+  "title": "Time and appointments",
+  "titleNl": "De tijd en afspraken maken",
+  "level": "A1",
+  "intro": "From the class handout “A1: De tijd en afspraken maken”. Ask and tell the time, say when something starts and how long it takes, and plan a time to meet. For more listening practice with clock times, use Drills → Telling the time.",
+  "notes": [
+    {
+      "id": "tijd",
+      "title": "1. Telling the time: half, kwart, voor and over",
+      "body": [
+        "[Half drie] means half an hour before three, so 2:30. It does not mean 3:30.",
+        "Up to quarter past, count from the full hour: [vijf over twee], [tien over twee], [kwart over twee].",
+        "From twenty past to twenty to, count around the half hour: [tien voor half drie] is 2:20, and [tien over half drie] is 2:40.",
+        "From quarter to, count towards the next full hour: [kwart voor drie], [vijf voor drie]."
+      ],
+      "examples": [
+        { "nl": "Het is [half drie].", "en": "It's 2:30." },
+        { "nl": "Het is [tien voor half drie].", "en": "It's 2:20." },
+        { "nl": "Het is [tien over half drie].", "en": "It's 2:40." },
+        { "nl": "Het is [kwart over drie].", "en": "It's 3:15." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 3: half and kwart", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_3#Half_en_kwart" },
+        { "label": "Wikibooks Dutch: What time is it?", "url": "https://en.wikibooks.org/wiki/Dutch/What_time_is_it%3F" }
+      ]
+    },
+    {
+      "id": "dagdeel",
+      "title": "2. Morning, afternoon, evening and night",
+      "body": [
+        "Dutch has no a.m. and p.m. Add the part of the day instead: ['s ochtends] or ['s morgens] in the morning, ['s middags] in the afternoon, ['s avonds] in the evening, and ['s nachts] at night.",
+        "You can also say [in de ochtend] or [in de avond], but 's ochtends and 's avonds are more common.",
+        "There is no special word for noon. Just say [twaalf uur]. For 00:00, say [middernacht] or twaalf uur 's nachts."
+      ],
+      "examples": [
+        { "nl": "Het is elf uur ['s ochtends].", "en": "It's 11 a.m." },
+        { "nl": "Het is elf uur ['s avonds].", "en": "It's 11 p.m." },
+        { "nl": "Het is [middernacht].", "en": "It's midnight." }
+      ]
+    },
+    {
+      "id": "klok24",
+      "title": "3. Written 20:00, said acht uur",
+      "body": [
+        "Dutch writes times with the 24-hour clock: 20:00 or 20.00 uur.",
+        "In everyday talk, say [acht uur] or [acht uur 's avonds]. You hear twintig uur only in announcements, such as at the station. Never say twintig honderd."
+      ],
+      "examples": [
+        { "nl": "De afspraak is om [acht uur 's avonds].", "en": "The appointment is at 8 p.m. (written 20:00)" }
+      ]
+    },
+    {
+      "id": "om-op",
+      "title": "4. om for the time, op for the day",
+      "body": [
+        "Use [om] before a clock time and [op] before a day: [op] donderdag [om] tien uur.",
+        "To ask about the start and the end, use [Hoe laat begint het?] and [Hoe laat eindigt het?]. The answer uses om: Het begint [om] negen uur.",
+        "To ask how long something takes, use duren: [Hoe lang duurt het?] Het duurt een uur."
+      ],
+      "examples": [
+        { "nl": "Kunnen we [op] donderdag [om] tien uur afspreken?", "en": "Can we meet on Thursday at ten?" },
+        { "nl": "Hoe laat [begint] de les?", "en": "What time does the class start?" },
+        { "nl": "Hoe lang [duurt] de les?", "en": "How long is the class?" }
+      ]
+    },
+    {
+      "id": "afspreken",
+      "title": "5. afspreken and de afspraak",
+      "body": [
+        "Afspreken means to arrange to meet. It is a split verb. In a simple sentence, af goes to the end: ik [spreek] om drie uur [af].",
+        "The forms are: ik spreek af, jij spreekt af, hij spreekt af, wij spreken af, jullie spreken af, zij spreken af.",
+        "After kunnen, zullen or willen, it stays in one piece at the end: kunnen we [afspreken]? The past form is [afgesproken].",
+        "The noun is [de afspraak], an appointment or a plan to meet. You [maak] een afspraak, and you can [vergeten] een afspraak."
+      ],
+      "examples": [
+        { "nl": "Ik [spreek] vanavond [af] met een vriendin.", "en": "I'm meeting a friend tonight." },
+        { "nl": "Wanneer kun je [afspreken]?", "en": "When can you meet?" },
+        { "nl": "Ik wil graag een [afspraak] maken.", "en": "I'd like to make an appointment." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 10: Separable verbs", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_10#Grammatica_10-1_~_Separable_verbs" }
+      ]
+    },
+    {
+      "id": "ja-nee",
+      "title": "6. Asking, saying yes and saying no",
+      "body": [
+        "To invite someone, ask [Heb je zin om … te …?] (do you feel like…?) or [Wil je met mij …?].",
+        "To say yes: [Ja, leuk!], [Ja, ik kan.] or [Ja, dat kan.] Dat kan means “that works”.",
+        "To say no politely: [Nee, sorry, ik kan niet.] or [Nee, helaas, ik heb al een afspraak.] Then offer another time: [Misschien een andere dag?]"
+      ],
+      "examples": [
+        { "nl": "[Heb je zin om] koffie [te] drinken?", "en": "Do you feel like having a coffee?" },
+        { "nl": "Ja, [dat kan].", "en": "Yes, that works." },
+        { "nl": "Nee, [helaas], ik heb dan al een afspraak.", "en": "No, unfortunately I already have an appointment then." }
+      ]
+    }
+  ],
+  "cards": [
+    { "id": "hoe-laat", "nl": "Hoe laat is het?", "en": "What time is it?", "reply": { "nl": "Het is half drie.", "en": "It's half past two." } },
+    { "id": "half-drie", "nl": "Het is half drie.", "en": "It's 2:30.", "rule": "half drie is half an hour before three.", "note": "tijd" },
+    { "id": "kwart-over", "nl": "Het is kwart over drie.", "en": "It's 3:15.", "rule": "Up to quarter past, count from the full hour.", "note": "tijd" },
+    { "id": "tien-voor-half", "nl": "Het is tien voor half twee.", "en": "It's 1:20.", "rule": "From twenty past, count around the half hour: ten before half two.", "note": "tijd" },
+    { "id": "tien-over-half", "nl": "Het is tien over half twee.", "en": "It's 1:40.", "rule": "Ten after half two: 1:40.", "note": "tijd" },
+    { "id": "kwart-voor", "nl": "Het is kwart voor zes.", "en": "It's 5:45.", "rule": "From quarter to, count towards the next full hour.", "note": "tijd" },
+    { "id": "ochtends", "nl": "Ik werk 's ochtends van negen tot twaalf.", "en": "I work from nine to twelve in the morning.", "rule": "'s ochtends: in the morning. Dutch has no a.m.", "note": "dagdeel" },
+    { "id": "avonds", "nl": "Het is elf uur 's avonds.", "en": "It's 11 p.m.", "rule": "'s avonds: in the evening. Dutch has no p.m.", "note": "dagdeel" },
+    { "id": "middernacht", "nl": "Het is al middernacht.", "en": "It's already midnight.", "note": "dagdeel" },
+    { "id": "acht-uur", "nl": "De afspraak is om acht uur 's avonds.", "en": "The appointment is at 8 p.m.", "rule": "Written 20:00, said acht uur.", "note": "klok24" },
+    { "id": "begint", "nl": "Hoe laat begint de les?", "en": "What time does the class start?", "reply": { "nl": "Om half tien.", "en": "At half past nine." }, "rule": "Question word first, then the verb.", "note": "om-op" },
+    { "id": "eindigt", "nl": "Hoe laat eindigt de film?", "en": "What time does the movie end?", "reply": { "nl": "Om tien uur.", "en": "At ten." }, "rule": "The answer uses om before the time.", "note": "om-op" },
+    { "id": "duurt", "nl": "Hoe lang duurt de les?", "en": "How long is the class?", "reply": { "nl": "De les duurt twee uur.", "en": "The class is two hours long." }, "rule": "How long something takes: duren.", "note": "om-op" },
+    { "id": "op-donderdag", "nl": "Kunnen we op donderdag om tien uur afspreken?", "en": "Can we meet on Thursday at ten?", "reply": { "nl": "Ja, dat kan.", "en": "Yes, that works." }, "rule": "op for the day, om for the time. After kunnen, afspreken stays in one piece at the end.", "note": "om-op" },
+    { "id": "wanneer", "nl": "Wanneer kan jij afspreken?", "en": "When can you meet?", "reply": { "nl": "Woensdagmiddag kan ik.", "en": "I can do Wednesday afternoon." }, "rule": "After kan, afspreken goes to the end in one piece.", "note": "afspreken" },
+    { "id": "spreek-af", "nl": "Ik spreek vanavond af met een vriendin.", "en": "I'm meeting a friend tonight.", "alts": ["Vanavond spreek ik af met een vriendin."], "rule": "afspreken splits: spreek second, af later in the sentence.", "note": "afspreken" },
+    { "id": "afspraak-maken", "nl": "Ik wil graag een afspraak maken.", "en": "I'd like to make an appointment.", "reply": { "nl": "Natuurlijk. Wanneer kunt u?", "en": "Of course. When can you come?" }, "rule": "de afspraak: an appointment. You maak een afspraak.", "note": "afspreken" },
+    { "id": "niet-vergeten", "nl": "Ik moet onze afspraak niet vergeten.", "en": "I mustn't forget our appointment.", "rule": "Two verbs: vergeten goes to the end.", "note": "sentence-structure/two-verbs" },
+    { "id": "kapper", "nl": "Ik ga om twee uur naar de kapper.", "en": "I'm going to the hairdresser at two.", "alts": ["Om twee uur ga ik naar de kapper."], "note": "om-op" },
+    { "id": "ja-leuk", "nl": "Ja, leuk, ik kan!", "en": "Yes, great, I can make it!", "note": "ja-nee" },
+    { "id": "dat-kan", "nl": "Ja, dat kan.", "en": "Yes, that works.", "note": "ja-nee" },
+    { "id": "al-afspraak", "nl": "Nee, helaas, ik heb dan al een afspraak.", "en": "No, unfortunately I already have an appointment then.", "rule": "A polite no: helaas means unfortunately.", "note": "ja-nee" },
+    { "id": "kan-niet", "nl": "Nee, sorry, morgen kan ik niet.", "en": "No, sorry, I can't make it tomorrow.", "rule": "morgen first, so kan comes before ik.", "note": "sentence-structure/verb-second" },
+    { "id": "andere-dag", "nl": "Misschien een andere dag?", "en": "Maybe another day?", "reply": { "nl": "Ja, wat dacht je van vrijdag?", "en": "Yes, how about Friday?" }, "note": "ja-nee" },
+    { "id": "zin", "nl": "Heb je zin om koffie te drinken?", "en": "Do you feel like having a coffee?", "reply": { "nl": "Ja, gezellig!", "en": "Yes, that'd be nice!" }, "rule": "zin hebben om … te …: to feel like doing something.", "note": "ja-nee" },
+    { "id": "met-mij", "nl": "Wil je met mij koffie drinken?", "en": "Do you want to have a coffee with me?", "alts": ["Wil je koffie drinken met mij?"], "reply": { "nl": "Graag! Wanneer?", "en": "I'd love to! When?" }, "rule": "Two verbs: drinken goes to the end. Met mij can also come last.", "note": "ja-nee" },
+    { "id": "zullen-we", "nl": "Zullen we dinsdag om tien uur afspreken?", "en": "Shall we meet on Tuesday at ten?", "reply": { "nl": "Prima, tot dinsdag!", "en": "Fine, see you Tuesday!" }, "rule": "An idea for both of you: Zullen we…?", "note": "future/zullen-we" }
+  ],
+  "readings": [
+    {
+      "id": "andere-tijden",
+      "kind": "Message from the language school",
+      "title": "Andere tijden in december",
+      "text": [
+        "Beste cursisten,",
+        "In december veranderen de tijden van de lessen. De les op dinsdag begint niet om negen uur, maar om kwart over negen. De les duurt nog steeds twee uur.",
+        "Op donderdag 18 december is er geen les. Dan is er om half acht 's avonds een kerstborrel in de kantine. Iedereen is welkom!",
+        "Heb je een vraag of wil je een afspraak maken met de docent? Stuur dan een e-mail. Het spreekuur is op vrijdag van tien uur tot half twaalf.",
+        "Met vriendelijke groet,",
+        "Marieke"
+      ],
+      "translation": [
+        "Dear students,",
+        "In December the class times change. The Tuesday class doesn't start at nine, but at quarter past nine. The class is still two hours long.",
+        "On Thursday 18 December there is no class. Instead there are Christmas drinks in the canteen at half past seven in the evening. Everyone is welcome!",
+        "Do you have a question, or do you want to make an appointment with the teacher? Then send an email. Office hours are on Friday from ten to half past eleven.",
+        "Kind regards,",
+        "Marieke"
+      ],
+      "glossary": [
+        { "nl": "de cursist", "en": "the student on a course" },
+        { "nl": "veranderen", "en": "to change" },
+        { "nl": "nog steeds", "en": "still" },
+        { "nl": "de kerstborrel", "en": "Christmas drinks" },
+        { "nl": "de docent", "en": "the teacher" },
+        { "nl": "het spreekuur", "en": "office hours, a time to drop in" }
+      ],
+      "questions": [
+        { "q": "What time does the Tuesday class start in December?", "options": ["9:00", "9:15", "9:30"], "answer": 1 },
+        { "q": "How long is the class?", "options": ["One hour", "An hour and a half", "Two hours"], "answer": 2 },
+        { "q": "What happens on Thursday 18 December?", "options": ["An extra class at 7:30", "Christmas drinks at 7:30 p.m.", "A test in the morning"], "answer": 1 },
+        { "q": "When can you drop in to see the teacher?", "options": ["Friday from 10:00 to 11:30", "Tuesday after class", "Friday from 10:30 to 12:00"], "answer": 0 }
+      ]
+    }
+  ],
+  "dialogs": [
+    {
+      "id": "koffie-afspreken",
+      "title": "Wanneer kun jij?",
+      "titleEn": "When are you free?",
+      "setting": "You and a classmate want to meet for a coffee and practice Dutch. You each look at your calendar for next week. His calendar: Monday 14:00–16:00 team meeting, Tuesday free from 9:00 to 11:00, Wednesday 12:00–13:00 lunch with a friend, Thursday 14:00–15:30 hairdresser, Friday 10:00–11:30 coffee with his sister. Classmates say je to each other.",
+      "roles": [
+        { "id": "ahmed", "name": "Ahmed", "en": "classmate", "voice": "male" },
+        { "id": "jij", "name": "Jij", "en": "you" }
+      ],
+      "lines": [
+        { "who": "ahmed", "nl": "Hoi! Zullen we volgende week samen koffie drinken? Dan kunnen we Nederlands oefenen.", "en": "Hi! Shall we have a coffee together next week? Then we can practice Dutch." },
+        { "who": "jij", "nl": "Goed idee! Wanneer kun jij?", "en": "Good idea! When are you free?" },
+        { "who": "ahmed", "nl": "Even in mijn agenda kijken. Kun je maandagochtend?", "en": "Let me check my calendar. Can you do Monday morning?" },
+        { "who": "jij", "nl": "Nee, sorry, maandag kan ik niet. Dan werk ik de hele dag.", "en": "No, sorry, I can't on Monday. I work all day then." },
+        { "who": "ahmed", "nl": "Jammer. En dinsdag? Dinsdagochtend ben ik vrij, van negen tot elf.", "en": "Too bad. And Tuesday? I'm free on Tuesday morning, from nine to eleven." },
+        { "who": "jij", "nl": "Dinsdagochtend heb ik Nederlandse les. Die begint om half tien.", "en": "On Tuesday morning I have Dutch class. It starts at half past nine." },
+        { "who": "ahmed", "nl": "O ja. Hoe lang duurt die les?", "en": "Oh, right. How long is that class?" },
+        { "who": "jij", "nl": "Twee uur. De les is om half twaalf afgelopen.", "en": "Two hours. The class finishes at half past eleven." },
+        { "who": "ahmed", "nl": "Dat is te laat. Om elf uur moet ik weg.", "en": "That's too late. I have to leave at eleven." },
+        { "who": "jij", "nl": "En woensdag?", "en": "And Wednesday?" },
+        { "who": "ahmed", "nl": "Om twaalf uur lunch ik met een vriend, maar om één uur ben ik klaar.", "en": "I'm having lunch with a friend at twelve, but I'm done at one." },
+        { "who": "jij", "nl": "Woensdagmiddag kan ik niet. Dan heeft mijn dochter zwemles.", "en": "I can't do Wednesday afternoon. My daughter has swimming lessons then." },
+        { "who": "ahmed", "nl": "Lastig! Donderdag ga ik om twee uur naar de kapper. Maar 's ochtends heb ik tijd.", "en": "Tricky! On Thursday I'm going to the hairdresser at two. But I'm free in the morning." },
+        { "who": "jij", "nl": "Donderdagochtend kan ik ook! Hoe laat?", "en": "I can do Thursday morning too! What time?" },
+        { "who": "ahmed", "nl": "Om tien uur? Of is dat te vroeg?", "en": "At ten? Or is that too early?" },
+        { "who": "jij", "nl": "Nee hoor, tien uur is prima. Ik breng eerst de kinderen naar school.", "en": "No, ten is fine. I'll take the kids to school first." },
+        { "who": "ahmed", "nl": "Waar spreken we af?", "en": "Where shall we meet?" },
+        { "who": "jij", "nl": "In het café bij het station? Daar hebben ze lekkere koffie.", "en": "At the café by the station? They have good coffee there." },
+        { "who": "ahmed", "nl": "Goed. Hoe lang heb je tijd?", "en": "Good. How long do you have?" },
+        { "who": "jij", "nl": "Tot ongeveer twaalf uur. Daarna moet ik boodschappen doen.", "en": "Until about twelve. After that I have to do the shopping." },
+        { "who": "ahmed", "nl": "Perfect. Dan spreken we af op donderdag om tien uur.", "en": "Perfect. So we'll meet on Thursday at ten." },
+        { "who": "jij", "nl": "Ik zet het meteen in mijn agenda.", "en": "I'll put it in my calendar right away." },
+        { "who": "ahmed", "nl": "Ik ook. Tot donderdag!", "en": "Me too. See you Thursday!" },
+        { "who": "jij", "nl": "Tot donderdag! Doei!", "en": "See you Thursday! Bye!" }
+      ]
+    }
+  ]
+}

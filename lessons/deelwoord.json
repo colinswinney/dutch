@@ -1,0 +1,192 @@
+{
+  "id": "deelwoord",
+  "group": "Dutch class",
+  "title": "The past form: what have they done?",
+  "titleNl": "Wat hebben zij gedaan?",
+  "level": "A1 → A2",
+  "intro": "From the class handout “Voltooid deelwoord” and the exercise “Wat hebben zij gedaan?”. Practice the right form of hebben or zijn, and the past form at the end. You can't hear the difference between -d and -t, so this lesson uses a lot of dictation.",
+  "preferredMode": "dictation",
+  "notes": [
+    {
+      "id": "drie-tijden",
+      "title": "1. Three tenses: ik fiets, ik fietste, ik heb gefietst",
+      "body": [
+        "Dutch has a present tense (de tegenwoordige tijd), a one-word past (de verleden tijd), and the past with hebben or zijn (de voltooide tijd).",
+        "The voltooide tijd is the one people use most when they talk. It has two parts: a form of [hebben] or [zijn] in second place, and the past form, [het voltooid deelwoord], at the end."
+      ],
+      "examples": [
+        { "nl": "Ik [fiets]. Ik [fietste]. Ik [heb] [gefietst].", "en": "I cycle. I cycled. I have cycled." },
+        { "nl": "Ik [ben]. Ik [was]. Ik [ben] [geweest].", "en": "I am. I was. I have been." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 6: Perfect tense", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_6#Perfect_tense" }
+      ]
+    },
+    {
+      "id": "kofschip",
+      "title": "2. Regular verbs: ge + ik form + t or d",
+      "body": [
+        "Take the ik form: werken gives werk, delen gives deel. Put [ge-] in front.",
+        "If the ik form ends in one of the letters of [’t kofschip] or [SoFTKeTCHuP], add -t. Those letters are t, k, f, s, ch and p. All other letters get -d.",
+        "If the ik form already ends in t or d, add nothing: wacht gives gewacht, praat gives gepraat.",
+        "Two exceptions to watch: leven and reizen. The ik form is leef and reis, but the verb has a v and a z, so they get -d: [geleefd], [gereisd]."
+      ],
+      "examples": [
+        { "nl": "werken, ik werk, [gewerkt]", "en": "k is in ’t kofschip, so -t" },
+        { "nl": "delen, ik deel, [gedeeld]", "en": "l is not in ’t kofschip, so -d" },
+        { "nl": "luisteren, ik luister, [geluisterd]", "en": "r is not in ’t kofschip, so -d" },
+        { "nl": "wachten, ik wacht, [gewacht]", "en": "already ends in t, so nothing extra" }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 6: Past forms on -d and -t", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_6#The_past_participle_on_-d_and_-t" }
+      ]
+    },
+    {
+      "id": "geen-ge",
+      "title": "3. No extra ge-: be-, ge-, her-, ver- and ont-",
+      "body": [
+        "Verbs that start with [be-], [ge-], [her-], [ver-] or [ont-] get no extra ge-: betalen → betaald, geloven → geloofd, herhalen → herhaald, vertellen → verteld, onthouden → onthouden.",
+        "Split verbs work differently. They put ge- in the middle and write it as one word: opruimen → [opgeruimd], afsluiten → [afgesloten], ophangen → [opgehangen]."
+      ],
+      "examples": [
+        { "nl": "Ik heb het hem [verteld].", "en": "I told him." },
+        { "nl": "Ik heb mijn kamer [opgeruimd].", "en": "I tidied my room." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 6: Verbs without ge-", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_6#Inseperable_verbs" }
+      ]
+    },
+    {
+      "id": "hebben-zijn",
+      "title": "4. hebben or zijn?",
+      "body": [
+        "You almost always use [hebben].",
+        "Use [zijn] with these verbs: zijn, beginnen, komen, gaan, worden, blijven and gebeuren.",
+        "Also use zijn when the sentence has [naar] in it, because then someone goes to a place: ik ben naar huis gefietst. Without a place, it's hebben: ik heb een uur gefietst."
+      ],
+      "examples": [
+        { "nl": "Ik [ben] bij de dokter [geweest].", "en": "I've been to the doctor." },
+        { "nl": "Wat [is] er [gebeurd]?", "en": "What happened?" },
+        { "nl": "Wij [zijn] naar het centrum [gegaan].", "en": "We went to the center." }
+      ],
+      "links": [
+        { "label": "Wikibooks Dutch, lesson 12: Verbs of motion with zijn or hebben", "url": "https://en.wikibooks.org/wiki/Dutch/Lesson_12#Verbs_of_motion" }
+      ]
+    },
+    {
+      "id": "vorm",
+      "title": "5. heb, hebt, heeft, hebben: match the person",
+      "body": [
+        "hebben: ik [heb], jij [hebt], hij or zij [heeft], wij, jullie and zij [hebben]. When jij comes after the verb, the t drops: [heb jij]?",
+        "zijn: ik [ben], jij [bent], hij or zij [is], wij, jullie and zij [zijn].",
+        "More than one person always gets hebben or zijn: de kinderen [hebben], wij [hebben]. Never wij heeft.",
+        "When a time word comes first, the verb still comes second, so heb goes before ik: [Gisteren heb ik] gewerkt."
+      ],
+      "examples": [
+        { "nl": "Wij [hebben] lang gewacht.", "en": "We waited a long time." },
+        { "nl": "[Heb jij] de trein gemist?", "en": "Did you miss the train?" },
+        { "nl": "[Gisteren heb ik] in de tuin gewerkt.", "en": "Yesterday I worked in the garden." }
+      ]
+    }
+  ],
+  "cards": [
+    { "id": "tuin-gewerkt", "nl": "Gisteren heb ik de hele middag in de tuin gewerkt.", "en": "Yesterday I worked in the garden all afternoon.", "alts": ["Ik heb gisteren de hele middag in de tuin gewerkt."], "rule": "werk ends in k, so -t: gewerkt. Gisteren comes first, so heb goes before ik.", "note": "vorm" },
+    { "id": "radio-geluisterd", "nl": "Heb jij gisteravond naar de radio geluisterd?", "en": "Did you listen to the radio last night?", "reply": { "nl": "Ja, naar het nieuws.", "en": "Yes, to the news." }, "rule": "luister ends in r, so -d: geluisterd.", "note": "kofschip" },
+    { "id": "tanden-gepoetst", "nl": "De kinderen hebben vanmorgen hun tanden gepoetst.", "en": "The children brushed their teeth this morning.", "rule": "poets ends in s, so -t: gepoetst. More than one child, so hebben.", "note": "kofschip" },
+    { "id": "geregend", "nl": "Het heeft gisteren bijna de hele dag geregend.", "en": "It rained almost all day yesterday.", "rule": "regen ends in n, so -d: geregend.", "note": "kofschip" },
+    { "id": "taart-gemaakt", "nl": "Mijn moeder heeft een lekkere taart gemaakt.", "en": "My mother made a delicious cake.", "rule": "maak ends in k, so -t: gemaakt.", "note": "kofschip" },
+    { "id": "spanje-gewoond", "nl": "Wij hebben vorig jaar drie weken in Spanje gewoond.", "en": "Last year we lived in Spain for three weeks.", "alts": ["Vorig jaar hebben wij drie weken in Spanje gewoond."], "rule": "woon ends in n, so -d: gewoond. Wij takes hebben, never heeft.", "note": "vorm" },
+    { "id": "docent-geluisterd", "nl": "De studenten hebben goed naar de docent geluisterd.", "en": "The students listened carefully to the teacher.", "rule": "De studenten is more than one person, so hebben.", "note": "vorm" },
+    { "id": "uitleg-gevraagd", "nl": "Fatima heeft de docent om extra uitleg gevraagd.", "en": "Fatima asked the teacher for an extra explanation.", "rule": "vraag ends in g, which is not in ’t kofschip, so -d: gevraagd.", "note": "kofschip" },
+    { "id": "woorden-geleerd", "nl": "Hebben jullie de nieuwe woorden al geleerd?", "en": "Have you all learned the new words yet?", "reply": { "nl": "Ja, gisteren al.", "en": "Yes, yesterday." }, "rule": "leer ends in r, so -d: geleerd. Jullie takes hebben.", "note": "kofschip" },
+    { "id": "diner-gekookt", "nl": "Mijn vriend heeft gisteravond een lekker diner gekookt.", "en": "My friend cooked a delicious dinner last night.", "rule": "kook ends in k, so -t: gekookt.", "note": "kofschip" },
+    { "id": "bus-gewacht", "nl": "Wij hebben heel lang op de bus gewacht.", "en": "We waited a very long time for the bus.", "rule": "wacht already ends in t, so add nothing: gewacht.", "note": "kofschip" },
+    { "id": "kamer-opgeruimd", "nl": "Ik heb vanochtend mijn kamer opgeruimd.", "en": "I tidied my room this morning.", "alts": ["Vanochtend heb ik mijn kamer opgeruimd."], "rule": "opruimen is a split verb: ge- goes in the middle. ruim ends in m, so -d: opgeruimd.", "note": "geen-ge" },
+    { "id": "buren-gepraat", "nl": "Wij hebben gezellig met de buren gepraat.", "en": "We had a nice chat with the neighbors.", "rule": "praat already ends in t, so add nothing: gepraat.", "note": "kofschip" },
+    { "id": "trein-gemist", "nl": "Heb jij de trein van acht uur gemist?", "en": "Did you miss the eight o'clock train?", "reply": { "nl": "Ja, helaas! Ik was te laat.", "en": "Yes, unfortunately! I was too late." }, "rule": "jij comes after the verb, so heb loses its t. mis ends in s, so -t: gemist.", "note": "vorm" },
+    { "id": "recept-geprobeerd", "nl": "De kok heeft een nieuw recept geprobeerd.", "en": "The chef tried a new recipe.", "rule": "probeer ends in r, so -d: geprobeerd. Pro- is not be-, so it still gets ge-.", "note": "kofschip" },
+    { "id": "computer-getest", "nl": "Mijn vader heeft de nieuwe computer getest.", "en": "My father tested the new computer.", "rule": "test already ends in t, so add nothing: getest.", "note": "kofschip" },
+    { "id": "auto-gehuurd", "nl": "Wij hebben vorige week een auto gehuurd.", "en": "We rented a car last week.", "alts": ["Vorige week hebben wij een auto gehuurd."], "rule": "huur ends in r, so -d: gehuurd.", "note": "kofschip" },
+    { "id": "doos-getild", "nl": "De man heeft een zware doos getild.", "en": "The man lifted a heavy box.", "rule": "til ends in l, so -d: getild.", "note": "kofschip" },
+    { "id": "woordjes-geoefend", "nl": "Heb jij de nieuwe woordjes thuis geoefend?", "en": "Did you practice the new words at home?", "reply": { "nl": "Ja, met de app.", "en": "Yes, with the app." }, "rule": "oefen ends in n, so -d: geoefend.", "note": "kofschip" },
+    { "id": "fotos-gedeeld", "nl": "De studenten hebben de foto's op WhatsApp gedeeld.", "en": "The students shared the photos on WhatsApp.", "rule": "deel ends in l, which is not in ’t kofschip, so -d: gedeeld, not gedeelt.", "note": "kofschip" },
+    { "id": "gereisd", "nl": "We hebben veel door Europa gereisd.", "en": "We've traveled a lot around Europe.", "rule": "The ik form is reis, but reizen has a z, so -d: gereisd.", "note": "kofschip" },
+    { "id": "geleefd", "nl": "Mijn opa heeft negentig jaar geleefd.", "en": "My grandpa lived to be ninety.", "rule": "The ik form is leef, but leven has a v, so -d: geleefd.", "note": "kofschip" },
+    { "id": "verteld", "nl": "Ik heb het hem al verteld.", "en": "I've already told him.", "rule": "vertellen starts with ver-, so no ge-: verteld.", "note": "geen-ge" },
+    { "id": "herhaald", "nl": "We hebben de les van vorige week herhaald.", "en": "We went over last week's lesson again.", "rule": "herhalen starts with her-, so no ge-: herhaald.", "note": "geen-ge" },
+    { "id": "verplaatst", "nl": "Ik heb de afspraak naar vrijdag verplaatst.", "en": "I moved the appointment to Friday.", "rule": "verplaatsen starts with ver-, so no ge-: verplaatst.", "note": "geen-ge" },
+    { "id": "dokter-geweest", "nl": "Ik ben gisteren bij de dokter geweest.", "en": "I went to the doctor yesterday.", "alts": ["Gisteren ben ik bij de dokter geweest."], "rule": "zijn takes zijn: ben geweest.", "note": "hebben-zijn" },
+    { "id": "begonnen", "nl": "De les is om negen uur begonnen.", "en": "The class started at nine.", "rule": "beginnen takes zijn, and starts with be-, so no extra ge-: begonnen.", "note": "hebben-zijn" },
+    { "id": "gebeurd", "nl": "Wat is er gebeurd?", "en": "What happened?", "reply": { "nl": "Ik ben van mijn fiets gevallen.", "en": "I fell off my bike." }, "rule": "gebeuren takes zijn. It starts with ge-, so no extra ge-.", "note": "hebben-zijn" },
+    { "id": "metro-gegaan", "nl": "Ze zijn met de metro naar het centrum gegaan.", "en": "They went to the center by metro.", "rule": "gaan, and naar a place: zijn.", "note": "hebben-zijn" },
+    { "id": "thuis-gebleven", "nl": "Ik ben de hele dag thuis gebleven.", "en": "I stayed at home all day.", "rule": "blijven takes zijn: ben gebleven.", "note": "hebben-zijn" },
+    { "id": "naar-huis-gefietst", "nl": "Ik ben naar huis gefietst.", "en": "I cycled home.", "rule": "naar a place: zijn. Without a place, it's heb gefietst.", "note": "hebben-zijn" }
+  ],
+  "readings": [
+    {
+      "id": "dierentuin",
+      "kind": "Story in the past",
+      "title": "Een dagje naar de dierentuin",
+      "text": [
+        "Vorige zaterdag zijn Lisa en Daan naar de dierentuin gegaan. Ze zijn met de trein naar de stad gereisd en daarna naar de ingang gelopen.",
+        "Bij de kassa hebben ze eerst kaartjes gekocht. Daarna zijn ze direct naar de apen gegaan. Daan heeft heel lang naar een kleine aap gekeken. Lisa heeft veel foto's gemaakt.",
+        "Om twaalf uur hebben ze op een bankje in de zon geluncht. Ze hebben broodjes gegeten en thee gedronken. Daarna zijn ze naar de pinguïns gegaan. Een verzorger heeft de pinguïns vis gegeven, en dat was heel grappig.",
+        "Om vijf uur is de dierentuin dichtgegaan. Lisa en Daan zijn moe maar blij naar huis gegaan. Ze hebben een geweldige dag gehad!"
+      ],
+      "translation": [
+        "Last Saturday Lisa and Daan went to the zoo. They took the train to the city and then walked to the entrance.",
+        "At the ticket desk they bought tickets first. Then they went straight to the monkeys. Daan watched a small monkey for a long time. Lisa took lots of photos.",
+        "At twelve they had lunch on a bench in the sun. They ate sandwiches and drank tea. After that they went to the penguins. A keeper fed the penguins fish, and that was really funny.",
+        "At five the zoo closed. Lisa and Daan went home tired but happy. They had a wonderful day!"
+      ],
+      "glossary": [
+        { "nl": "de dierentuin", "en": "the zoo" },
+        { "nl": "de ingang", "en": "the entrance" },
+        { "nl": "de kassa", "en": "the ticket desk, the checkout" },
+        { "nl": "het kaartje", "en": "the ticket" },
+        { "nl": "de aap", "en": "the monkey" },
+        { "nl": "de verzorger", "en": "the keeper" },
+        { "nl": "dichtgaan", "en": "to close" },
+        { "nl": "geweldig", "en": "wonderful, great" }
+      ],
+      "questions": [
+        { "q": "How did Lisa and Daan get to the city?", "options": ["By bus", "By train", "By car"], "answer": 1 },
+        { "q": "What did Daan do for a long time?", "options": ["Took photos", "Fed the penguins", "Watched a small monkey"], "answer": 2 },
+        { "q": "Why does the story say “zijn … gegaan” but “hebben … gekocht”?", "options": ["gaan means moving to a place, so it takes zijn", "gaan is irregular, so it takes zijn", "kopen happened first, so it takes hebben"], "answer": 0 },
+        { "q": "When did the zoo close?", "options": ["At four", "At five", "At six"], "answer": 1 }
+      ]
+    }
+  ],
+  "dialogs": [
+    {
+      "id": "weekend-in-de-les",
+      "title": "Wat heb je dit weekend gedaan?",
+      "titleEn": "What did you do this weekend?",
+      "setting": "It's Monday morning at your Dutch class. The teacher asks about your weekend, and you ask about the homework. In this class, everyone says je, the teacher too.",
+      "roles": [
+        { "id": "docent", "name": "Docent Peter", "en": "teacher", "voice": "male" },
+        { "id": "jij", "name": "Jij", "en": "you" }
+      ],
+      "lines": [
+        { "who": "docent", "nl": "Goedemorgen! Wat heb je dit weekend gedaan?", "en": "Good morning! What did you do this weekend?" },
+        { "who": "jij", "nl": "Zaterdag heb ik in de tuin gewerkt. Het was mooi weer.", "en": "On Saturday I worked in the garden. The weather was nice." },
+        { "who": "docent", "nl": "Lekker! En zondag?", "en": "Nice! And on Sunday?" },
+        { "who": "jij", "nl": "Zondag zijn we met de kinderen naar de dierentuin gegaan.", "en": "On Sunday we went to the zoo with the kids." },
+        { "who": "docent", "nl": "Leuk! Welke dieren hebben jullie gezien?", "en": "Fun! Which animals did you see?" },
+        { "who": "jij", "nl": "We hebben de olifanten en de apen gezien. De kinderen vonden de pinguïns het leukst.", "en": "We saw the elephants and the monkeys. The kids liked the penguins best." },
+        { "who": "docent", "nl": "En heb je ook je huiswerk gemaakt?", "en": "And did you do your homework too?" },
+        { "who": "jij", "nl": "Ja, ik heb de nieuwe woorden geleerd en de oefening gemaakt.", "en": "Yes, I learned the new words and did the exercise." },
+        { "who": "docent", "nl": "Heel goed. Heb je nog vragen over de oefening?", "en": "Very good. Do you have any questions about the exercise?" },
+        { "who": "jij", "nl": "Ja. Is het gedeeld met een d, of met een t?", "en": "Yes. Is gedeeld spelled with a d or with a t?" },
+        { "who": "docent", "nl": "Met een d. Kijk naar de ik-vorm: ik deel. De l zit niet in ’t kofschip.", "en": "With a d. Look at the ik form: ik deel. The l isn't in ’t kofschip." },
+        { "who": "jij", "nl": "O ja! En gewacht? Krijgt dat nog een extra t?", "en": "Oh, right! And gewacht? Does that get an extra t?" },
+        { "who": "docent", "nl": "Nee. Wacht eindigt al op een t, dus je zet er niets achter.", "en": "No. Wacht already ends in a t, so you add nothing." },
+        { "who": "jij", "nl": "Dank je, nu snap ik het. En wanneer gebruik ik ben?", "en": "Thanks, now I get it. And when do I use ben?" },
+        { "who": "docent", "nl": "Bij gaan, komen, blijven, worden, beginnen en gebeuren. En als er naar in de zin staat.", "en": "With gaan, komen, blijven, worden, beginnen and gebeuren. And when naar is in the sentence." },
+        { "who": "jij", "nl": "Dus: ik ben naar huis gefietst. Maar: ik heb een uur gefietst?", "en": "So: I cycled home. But: I cycled for an hour?" },
+        { "who": "docent", "nl": "Precies! Je leert snel.", "en": "Exactly! You learn fast." },
+        { "who": "jij", "nl": "Dank je wel! Ik heb ook veel geoefend.", "en": "Thank you! I've practiced a lot too." }
+      ]
+    }
+  ]
+}

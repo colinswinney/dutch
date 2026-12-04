@@ -1,0 +1,151 @@
+{
+  "id": "sinterklaas",
+  "group": "Everyday life",
+  "title": "Sinterklaas and present evening",
+  "titleNl": "Sinterklaas en pakjesavond",
+  "level": "A1 → A2",
+  "intro": "Sinterklaas is the big family celebration in early December, and school takes part too. Learn the words for shoes, sweets, drawing names and poems. Then read a poem from Sint and a message from school.",
+  "notes": [
+    {
+      "id": "sint",
+      "title": "From the middle of November to 5 December",
+      "body": [
+        "In the middle of November, Sinterklaas arrives by boat. The story is that he lives in Spain. His helpers, the [Pieten], come with him.",
+        "On some evenings, children put a shoe by the door or the fireplace. This is called [je schoen zetten]. They put in a carrot for Sint's horse and sing a song. In the morning there are sweets or a small present in the shoe.",
+        "On the evening of 5 December, families celebrate [pakjesavond], the evening of presents.",
+        "Typical sweets are [pepernoten] or [kruidnoten] (small spiced cookies), a [chocoladeletter] with the first letter of your name, and [speculaas]."
+      ],
+      "examples": [
+        { "nl": "Vanavond mogen de kinderen hun [schoen zetten].", "en": "Tonight the children can put their shoes out." },
+        { "nl": "Op vijf december is het [pakjesavond].", "en": "The fifth of December is present evening." }
+      ],
+      "links": [
+        { "label": "Wikipedia: Sinterklaas", "url": "https://en.wikipedia.org/wiki/Sinterklaas" }
+      ]
+    },
+    {
+      "id": "lootjes",
+      "title": "Drawing names, surprises and poems",
+      "body": [
+        "Older children and adults often [trekken lootjes]: they draw names. You buy a small present for the person you drew.",
+        "You hide the present in a [surprise], a funny homemade package. You add a rhyming [gedicht] that gently teases the person.",
+        "You sign the poem from Sint, or from Sint en Piet, never with your own name. Then everyone reads their poem out loud before they open the present."
+      ],
+      "examples": [
+        { "nl": "Wie heb jij [getrokken]?", "en": "Whose name did you draw?" },
+        { "nl": "Ik moet nog een [gedicht] schrijven.", "en": "I still have to write a poem." }
+      ]
+    },
+    {
+      "id": "voorzetsels",
+      "title": "Verbs with a fixed small word: lachen om, trots op, bezig met",
+      "body": [
+        "Many verbs and phrases always come with the same small word. English often uses a different one, so learn the pair together.",
+        "[lachen om]: to laugh about. [trots zijn op]: to be proud of. [bezig zijn met]: to be busy with, to work on. [wachten op]: to wait for. [denken aan]: to think of."
+      ],
+      "examples": [
+        { "nl": "Sint en Piet zijn heel [trots op] jou.", "en": "Sint and Piet are very proud of you." },
+        { "nl": "Ik ben [bezig met] mijn gedicht.", "en": "I'm working on my poem." },
+        { "nl": "De kinderen [wachten op] Sinterklaas.", "en": "The children are waiting for Sinterklaas." }
+      ]
+    }
+  ],
+  "cards": [
+    { "id": "boot", "nl": "Sinterklaas komt met de boot uit Spanje.", "en": "Sinterklaas comes from Spain by boat.", "note": "sint" },
+    { "id": "schoen-zetten", "nl": "Mogen we vanavond onze schoen zetten?", "en": "Can we put our shoes out tonight?", "reply": { "nl": "Ja, maar vergeet de wortel voor het paard niet!", "en": "Yes, but don't forget the carrot for the horse!" }, "note": "sint" },
+    { "id": "in-schoen", "nl": "Wat zit er in je schoen?", "en": "What's in your shoe?", "reply": { "nl": "Pepernoten en een chocoladeletter!", "en": "Pepernoten and a chocolate letter!" }, "note": "sint" },
+    { "id": "chocoladeletter", "nl": "Ik heb een chocoladeletter gekregen.", "en": "I got a chocolate letter.", "rule": "krijgen, kreeg, gekregen.", "note": "onregelmatig/ij-ee" },
+    { "id": "pakjesavond", "nl": "Op vijf december vieren we pakjesavond.", "en": "On 5 December we celebrate present evening.", "alts": ["We vieren op vijf december pakjesavond."], "note": "sint" },
+    { "id": "liedje", "nl": "Zullen we een sinterklaasliedje zingen?", "en": "Shall we sing a Sinterklaas song?", "reply": { "nl": "Ja, leuk! Welk liedje?", "en": "Yes, fun! Which song?" }, "rule": "An idea for both of you: Zullen we…?", "note": "future/zullen-we" },
+    { "id": "lootjes", "nl": "Hebben jullie al lootjes getrokken?", "en": "Have you drawn names yet?", "reply": { "nl": "Ja, vorige week.", "en": "Yes, last week." }, "rule": "trekken, trok, getrokken.", "note": "lootjes" },
+    { "id": "wie-getrokken", "nl": "Wie heb jij getrokken?", "en": "Whose name did you draw?", "reply": { "nl": "Dat mag ik niet zeggen!", "en": "I'm not allowed to say!" }, "note": "lootjes" },
+    { "id": "gedicht", "nl": "Ik moet nog een gedicht schrijven.", "en": "I still have to write a poem.", "rule": "Two verbs: schrijven goes to the end.", "note": "lootjes" },
+    { "id": "surprise", "nl": "Ik ben de hele avond met mijn surprise bezig geweest.", "en": "I spent the whole evening working on my surprise.", "rule": "bezig zijn met: to work on something.", "note": "voorzetsels" },
+    { "id": "lachen-om", "nl": "Sint en Piet moeten vaak om je lachen.", "en": "You often make Sint and Piet laugh.", "rule": "lachen om: to laugh about. Moeten lachen: can't help laughing.", "note": "voorzetsels" },
+    { "id": "trots-op", "nl": "Sint en Piet zijn heel trots op jou.", "en": "Sint and Piet are very proud of you.", "rule": "trots zijn op: to be proud of.", "note": "voorzetsels" },
+    { "id": "bezig-met", "nl": "Je bent heel serieus bezig met Nederlands leren.", "en": "You're working very hard at learning Dutch.", "rule": "bezig zijn met: to be busy with, to work on.", "note": "voorzetsels" },
+    { "id": "wachten-op", "nl": "De kinderen wachten op Sinterklaas.", "en": "The children are waiting for Sinterklaas.", "rule": "wachten op: to wait for.", "note": "voorzetsels" },
+    { "id": "zon", "nl": "Je bent zo'n grappig kind!", "en": "You're such a funny kid!", "rule": "zo'n is short for zo een: such a." },
+    { "id": "gebracht", "nl": "Wat heeft Sinterklaas je gebracht?", "en": "What did Sinterklaas bring you?", "reply": { "nl": "Een boek en een spelletje!", "en": "A book and a game!" }, "rule": "brengen, bracht, gebracht.", "note": "onregelmatig/apart" },
+    { "id": "dank-je", "nl": "Dank je wel, Sinterklaas!", "en": "Thank you, Sinterklaas!" },
+    { "id": "groeten", "nl": "Hartelijke groeten, Sint en Piet.", "en": "Warm regards, Sint and Piet." }
+  ],
+  "readings": [
+    {
+      "id": "gedicht-noor",
+      "kind": "A poem from Sint",
+      "title": "Lieve Noor",
+      "text": [
+        "Lieve Noor,",
+        "Sint keek in zijn grote boek en zei: ‘Kijk nou, daar staat een heel lang stuk over jou!’",
+        "Je fietst elke dag naar school, door regen en wind, net als een echt Nederlands kind.",
+        "In de klas ben je vrolijk, en met rekenen heel snel. Met spelling gaat het… nou ja, bijna wel!",
+        "Maar je kamer, lieve Noor, die is een ramp: Piet vond onder je bed een sok, een appel en een lamp.",
+        "Daarom krijg je van de Sint dit cadeau: een grote doos voor alle spullen op je bureau.",
+        "Hartelijke groeten,",
+        "Sint en Piet"
+      ],
+      "translation": [
+        "Dear Noor,",
+        "Sint looked in his big book and said: “Look at that, there's a very long piece about you!”",
+        "You cycle to school every day, through rain and wind, just like a real Dutch kid.",
+        "In class you're cheerful, and very quick at math. Spelling is going… well, almost fine!",
+        "But your room, dear Noor, is a disaster: under your bed Piet found a sock, an apple and a lamp.",
+        "That's why Sint is giving you this present: a big box for all the things on your desk.",
+        "Warm regards,",
+        "Sint and Piet"
+      ],
+      "glossary": [
+        { "nl": "kijk nou", "en": "look at that" },
+        { "nl": "het stuk", "en": "the piece, the part" },
+        { "nl": "door regen en wind", "en": "through rain and wind" },
+        { "nl": "vrolijk", "en": "cheerful, happy" },
+        { "nl": "rekenen", "en": "math, doing sums" },
+        { "nl": "de ramp", "en": "the disaster" },
+        { "nl": "de spullen", "en": "the things, the stuff" },
+        { "nl": "het bureau", "en": "the desk" }
+      ],
+      "questions": [
+        { "q": "Where did Sint read about Noor?", "options": ["In a letter from school", "In his big book", "On his phone"], "answer": 1 },
+        { "q": "How does Noor get to school?", "options": ["By bike, even in rain and wind", "On foot", "By bus when it rains"], "answer": 0 },
+        { "q": "What is going a bit less well at school?", "options": ["Math", "Spelling", "Reading"], "answer": 1 },
+        { "q": "What did Piet find under Noor's bed?", "options": ["A cat and a book", "Her homework", "A sock, an apple and a lamp"], "answer": 2 },
+        { "q": "What is the present?", "options": ["A box for the things on her desk", "A new lamp", "A new bike"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "sint-op-school",
+      "kind": "Message from school",
+      "title": "Sinterklaas op school",
+      "text": [
+        "Beste ouders,",
+        "Op vrijdag 5 december komt Sinterklaas bij ons op school. De kinderen moeten om kwart over acht in de klas zijn. Om half negen staan we allemaal op het plein en zingen we liedjes.",
+        "De kinderen van groep 5 tot en met 8 hebben lootjes getrokken. Let op: de surprise en het gedicht moeten donderdag op school zijn.",
+        "Die dag zijn alle kinderen om twaalf uur vrij. Er is geen overblijven.",
+        "Met vriendelijke groet,",
+        "Het team"
+      ],
+      "translation": [
+        "Dear parents,",
+        "On Friday 5 December Sinterklaas is coming to our school. The children need to be in class at quarter past eight. At half past eight we'll all stand in the playground and sing songs.",
+        "The children in groups 5 to 8 have drawn names. Please note: the surprise and the poem must be at school on Thursday.",
+        "That day all children finish at twelve. There is no lunch at school.",
+        "Kind regards,",
+        "The school team"
+      ],
+      "glossary": [
+        { "nl": "het plein", "en": "the playground, the square" },
+        { "nl": "groep 5 tot en met 8", "en": "groups 5 to 8, about ages 8 to 12" },
+        { "nl": "let op", "en": "please note" },
+        { "nl": "vrij zijn", "en": "to be off, to finish for the day" },
+        { "nl": "het overblijven", "en": "staying at school for lunch" }
+      ],
+      "questions": [
+        { "q": "What time do the children need to be in class?", "options": ["8:00", "8:15", "8:30"], "answer": 1 },
+        { "q": "Who drew names?", "options": ["Groups 1 to 4", "Groups 5 to 8", "All the children"], "answer": 1 },
+        { "q": "When must the surprise and poem be at school?", "options": ["On Thursday", "On Friday morning", "On Monday"], "answer": 0 },
+        { "q": "What is different about lunch that day?", "options": ["Sint brings lunch", "There is a party lunch", "The children go home at twelve"], "answer": 2 }
+      ]
+    }
+  ]
+}
